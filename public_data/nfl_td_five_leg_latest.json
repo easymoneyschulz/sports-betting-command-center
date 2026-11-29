@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-26T14:49:58.132529+00:00",
+  "generated_at_utc": "2026-11-29T14:46:42.168199+00:00",
   "strategy": "V3 five-leg TD long shot",
   "status": "PAPER_PICK",
   "reason": "Research candidate within target odds; not a recommended wager",
@@ -11,9 +11,9 @@
       "team": "TEN",
       "opponent": "JAX",
       "td_probability": 0.6388,
-      "american_odds": 125,
+      "american_odds": 130,
       "sportsbook": "draftkings",
-      "edge": 0.1944
+      "edge": 0.204
     },
     {
       "player_name": "B.Irving",
@@ -22,20 +22,9 @@
       "team": "TB",
       "opponent": "CAR",
       "td_probability": 0.7336,
-      "american_odds": -120,
+      "american_odds": -125,
       "sportsbook": "draftkings",
-      "edge": 0.1882
-    },
-    {
-      "player_name": "J.Cook",
-      "player_id": "00-0037248",
-      "game_id": "2026_12_KC_BUF",
-      "team": "BUF",
-      "opponent": "KC",
-      "td_probability": 0.681,
-      "american_odds": -105,
-      "sportsbook": "draftkings",
-      "edge": 0.1688
+      "edge": 0.1781
     },
     {
       "player_name": "C.McCaffrey",
@@ -49,18 +38,29 @@
       "edge": 0.1271
     },
     {
-      "player_name": "C.Lamb",
-      "player_id": "00-0036358",
-      "game_id": "2026_12_PHI_DAL",
-      "team": "DAL",
-      "opponent": "PHI",
-      "td_probability": 0.6464,
-      "american_odds": -160,
+      "player_name": "B.Hall",
+      "player_id": "00-0038120",
+      "game_id": "2026_12_NYJ_MIA",
+      "team": "NYJ",
+      "opponent": "MIA",
+      "td_probability": 0.4186,
+      "american_odds": 125,
       "sportsbook": "draftkings",
-      "edge": 0.031
+      "edge": -0.0258
+    },
+    {
+      "player_name": "B.Robinson",
+      "player_id": "00-0038542",
+      "game_id": "2026_12_ATL_MIN",
+      "team": "ATL",
+      "opponent": "MIN",
+      "td_probability": 0.5065,
+      "american_odds": -120,
+      "sportsbook": "draftkings",
+      "edge": -0.0389
     }
   ],
-  "combined_american_odds": 2111,
-  "estimated_hit_probability_independence": 0.14832,
-  "estimated_profit_on_20": 422.25
+  "combined_american_odds": 2786,
+  "estimated_hit_probability_independence": 0.07145,
+  "estimated_profit_on_20": 557.1
 }
