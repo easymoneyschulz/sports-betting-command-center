@@ -1,143 +1,294 @@
 game_date,game_id,player_id,player_name,opponent,team,v2_projection,model_version,sample_games
-2026-11-28,401910046,2581184,Anthony Gill,Orlando Magic,Washington Wizards,1.4267,ROLLING_REBUILD_V0,6
-2026-11-28,401910046,4277905,Trae Young,Orlando Magic,Washington Wizards,14.12,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4278129,Deandre Ayton,Orlando Magic,Washington Wizards,1.19,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4432819,Tre Mann,Orlando Magic,Washington Wizards,1.1422,ROLLING_REBUILD_V0,9
-2026-11-28,401910046,4432907,Justin Champagnie,Orlando Magic,Washington Wizards,5.8,ROLLING_REBUILD_V0,5
-2026-11-28,401910046,4845374,Bub Carrington,Orlando Magic,Washington Wizards,3.19,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5104155,Bilal Coulibaly,Orlando Magic,Washington Wizards,6.885,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5142718,AJ Dybantsa,Orlando Magic,Washington Wizards,18.31,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5144126,Will Riley,Orlando Magic,Washington Wizards,3.37,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5160992,Alex Sarr,Orlando Magic,Washington Wizards,10.4,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5174563,Kyshawn George,Orlando Magic,Washington Wizards,18.035,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5238230,Tre Johnson,Orlando Magic,Washington Wizards,6.675,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,6583,Anthony Davis,Orlando Magic,Washington Wizards,27.54,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,6609,Khris Middleton,Orlando Magic,Washington Wizards,4.95,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,3133635,Jevon Carter,Washington Wizards,Orlando Magic,4.865,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4066320,Desmond Bane,Washington Wizards,Orlando Magic,19.47,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4277847,Wendell Carter Jr.,Washington Wizards,Orlando Magic,11.76,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4278572,Jamal Cain,Washington Wizards,Orlando Magic,3.335,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4348700,Goga Bitadze,Washington Wizards,Orlando Magic,5.065,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4397204,Colin Castleton,Washington Wizards,Orlando Magic,2.325,ROLLING_REBUILD_V0,6
-2026-11-28,401910046,4432165,Jalen Suggs,Washington Wizards,Orlando Magic,9.16,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4566434,Franz Wagner,Washington Wizards,Orlando Magic,25.88,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4593034,Alex Morales,Washington Wizards,Orlando Magic,1.945,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4702382,Tristan da Silva,Washington Wizards,Orlando Magic,14.105,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,4712849,Anthony Black,Washington Wizards,Orlando Magic,14.31,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,5239561,Jase Richardson,Washington Wizards,Orlando Magic,4.565,ROLLING_REBUILD_V0,10
-2026-11-28,401910046,6478,Nikola Vucevic,Washington Wizards,Orlando Magic,4.83,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,2583632,Royce O'Neale,Brooklyn Nets,Charlotte Hornets,5.065,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,3032979,Dennis Schroder,Brooklyn Nets,Charlotte Hornets,8.89,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,3135045,Grayson Allen,Brooklyn Nets,Charlotte Hornets,14.48,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4395651,Coby White,Brooklyn Nets,Charlotte Hornets,14.39,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4396971,Naz Reid,Brooklyn Nets,Charlotte Hornets,18.93,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4433249,Moussa Diabate,Brooklyn Nets,Charlotte Hornets,11.035,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4433287,Brandon Miller,Brooklyn Nets,Charlotte Hornets,19.515,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4576060,Ryan Kalkbrenner,Brooklyn Nets,Charlotte Hornets,4.385,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4602025,Sion James,Brooklyn Nets,Charlotte Hornets,6.365,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5060701,Christian Anderson,Brooklyn Nets,Charlotte Hornets,11.115,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5211176,Tidjane Salaun,Brooklyn Nets,Charlotte Hornets,3.615,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5239590,Liam McNeeley,Brooklyn Nets,Charlotte Hornets,3.615,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5281370,Hannes Steinbach,Brooklyn Nets,Charlotte Hornets,3.9411,ROLLING_REBUILD_V0,9
-2026-11-28,401910047,3064514,Julius Randle,Charlotte Hornets,Brooklyn Nets,23.23,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,3150844,Moritz Wagner,Charlotte Hornets,Brooklyn Nets,7.63,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,3907823,Terance Mann,Charlotte Hornets,Brooklyn Nets,0.93,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4278104,Michael Porter Jr.,Charlotte Hornets,Brooklyn Nets,15.84,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4432194,Day'Ron Sharpe,Charlotte Hornets,Brooklyn Nets,9.92,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4687718,Josh Minott,Charlotte Hornets,Brooklyn Nets,2.42,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4702177,Keon Ellis,Charlotte Hornets,Brooklyn Nets,3.655,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,4712896,Noah Clowney,Charlotte Hornets,Brooklyn Nets,8.73,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5037873,Drake Powell,Charlotte Hornets,Brooklyn Nets,1.7833,ROLLING_REBUILD_V0,6
-2026-11-28,401910047,5101761,Mikel Brown Jr.,Charlotte Hornets,Brooklyn Nets,14.165,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5107173,Danny Wolf,Charlotte Hornets,Brooklyn Nets,9.465,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5174655,Chaney Johnson,Charlotte Hornets,Brooklyn Nets,2.735,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5175643,Egor Demin,Charlotte Hornets,Brooklyn Nets,11.155,ROLLING_REBUILD_V0,10
-2026-11-28,401910047,5279130,Nolan Traore,Charlotte Hornets,Brooklyn Nets,13.78,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,2595516,Norman Powell,Indiana Pacers,Chicago Bulls,22.035,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,2990984,Buddy Hield,Indiana Pacers,Chicago Bulls,14.53,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4066650,Zach Collins,Indiana Pacers,Chicago Bulls,4.365,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4278067,Nic Claxton,Indiana Pacers,Chicago Bulls,9.28,ROLLING_REBUILD_V0,8
-2026-11-28,401910048,4395626,Tre Jones,Indiana Pacers,Chicago Bulls,11.27,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4397189,Jalen Smith,Indiana Pacers,Chicago Bulls,15.17,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4431687,Patrick Williams,Indiana Pacers,Chicago Bulls,6.575,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4432822,Isaac Okoro,Indiana Pacers,Chicago Bulls,10.475,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4683750,Jordan Hawkins,Indiana Pacers,Chicago Bulls,6.775,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4711294,Matas Buzelis,Indiana Pacers,Chicago Bulls,18.15,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4848625,Dailyn Swain,Indiana Pacers,Chicago Bulls,2.93,ROLLING_REBUILD_V0,6
-2026-11-28,401910048,4871145,Josh Giddey,Indiana Pacers,Chicago Bulls,11.54,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4898010,Jaylin Sellers,Indiana Pacers,Chicago Bulls,5.9233,ROLLING_REBUILD_V0,9
-2026-11-28,401910048,5044385,Leonard Miller,Indiana Pacers,Chicago Bulls,3.57,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,5095151,Caleb Wilson,Indiana Pacers,Chicago Bulls,18.235,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,5242496,Noa Essengue,Indiana Pacers,Chicago Bulls,6.015,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,2530530,T.J. McConnell,Chicago Bulls,Indiana Pacers,7.42,ROLLING_REBUILD_V0,7
-2026-11-28,401910048,2580365,Larry Nance Jr.,Chicago Bulls,Indiana Pacers,4.245,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,3133603,Kelly Oubre Jr.,Chicago Bulls,Indiana Pacers,14.425,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,3149673,Pascal Siakam,Chicago Bulls,Indiana Pacers,22.085,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4017837,Ivica Zubac,Chicago Bulls,Indiana Pacers,11.58,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4065731,Jay Huff,Chicago Bulls,Indiana Pacers,7.59,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4278355,Obi Toppin,Chicago Bulls,Indiana Pacers,9.615,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4395712,Andrew Nembhard,Chicago Bulls,Indiana Pacers,14.71,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4396909,Aaron Nesmith,Chicago Bulls,Indiana Pacers,8.215,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4396993,Tyrese Haliburton,Chicago Bulls,Indiana Pacers,21.1467,ROLLING_REBUILD_V0,6
-2026-11-28,401910048,4398207,Jalen Slawson,Chicago Bulls,Indiana Pacers,5.965,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4431752,Kobe Brown,Chicago Bulls,Indiana Pacers,5.04,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,4592829,Quenton Jackson,Chicago Bulls,Indiana Pacers,7.6,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,5105854,Braden Smith,Chicago Bulls,Indiana Pacers,5.53,ROLLING_REBUILD_V0,10
-2026-11-28,401910048,5106060,Jarace Walker,Chicago Bulls,Indiana Pacers,3.93,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,2991043,Caris LeVert,Oklahoma City Thunder,Milwaukee Bucks,2.1614,ROLLING_REBUILD_V0,7
-2026-11-28,401910049,3133628,Myles Turner,Oklahoma City Thunder,Milwaukee Bucks,8.03,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,3134907,Kyle Kuzma,Oklahoma City Thunder,Milwaukee Bucks,15.285,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4277843,Gary Trent Jr.,Oklahoma City Thunder,Milwaukee Bucks,4.0722,ROLLING_REBUILD_V0,9
-2026-11-28,401910049,4277922,Jericho Sims,Oklahoma City Thunder,Milwaukee Bucks,1.48,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4395725,Tyler Herro,Oklahoma City Thunder,Milwaukee Bucks,24.73,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4397475,AJ Green,Oklahoma City Thunder,Milwaukee Bucks,4.0,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4432848,Jaime Jaquez Jr.,Oklahoma City Thunder,Milwaukee Bucks,12.965,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4591725,Ryan Rollins,Oklahoma City Thunder,Milwaukee Bucks,8.86,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4997526,Ousmane Dieng,Oklahoma City Thunder,Milwaukee Bucks,4.425,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5082206,Brayden Burries,Oklahoma City Thunder,Milwaukee Bucks,13.855,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5105623,Kel'el Ware,Oklahoma City Thunder,Milwaukee Bucks,9.135,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5164559,Nate Ament,Oklahoma City Thunder,Milwaukee Bucks,6.87,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5214640,Kasparas Jakucionis,Oklahoma City Thunder,Milwaukee Bucks,8.8,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5214989,Bogoljub Markovic,Oklahoma City Thunder,Milwaukee Bucks,2.0,ROLLING_REBUILD_V0,5
-2026-11-28,401910049,2991350,Alex Caruso,Milwaukee Bucks,Oklahoma City Thunder,7.9,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,3133626,Kenrich Williams,Milwaukee Bucks,Oklahoma City Thunder,10.9,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4222252,Isaiah Hartenstein,Milwaukee Bucks,Oklahoma City Thunder,8.71,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4278073,Shai Gilgeous-Alexander,Milwaukee Bucks,Oklahoma City Thunder,34.51,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4432185,Micah Peavy,Milwaukee Bucks,Oklahoma City Thunder,4.415,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4432823,Jaylin Williams,Milwaukee Bucks,Oklahoma City Thunder,2.7178,ROLLING_REBUILD_V0,9
-2026-11-28,401910049,4593803,Jalen Williams,Milwaukee Bucks,Oklahoma City Thunder,15.0,ROLLING_REBUILD_V0,5
-2026-11-28,401910049,4683778,Jared McCain,Milwaukee Bucks,Oklahoma City Thunder,16.055,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4684208,Brooks Barnhizer,Milwaukee Bucks,Oklahoma City Thunder,2.815,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,4702384,Nique Clifford,Milwaukee Bucks,Oklahoma City Thunder,4.4289,ROLLING_REBUILD_V0,9
-2026-11-28,401910049,4900671,Ajay Mitchell,Milwaukee Bucks,Oklahoma City Thunder,16.495,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5105800,Josh Dix,Milwaukee Bucks,Oklahoma City Thunder,3.545,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5174983,Aday Mara,Milwaukee Bucks,Oklahoma City Thunder,12.955,ROLLING_REBUILD_V0,10
-2026-11-28,401910049,5241364,Bennett Stirtz,Milwaukee Bucks,Oklahoma City Thunder,9.835,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,2990992,Marcus Smart,Philadelphia 76ers,Houston Rockets,5.825,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,2991230,Fred VanVleet,Philadelphia 76ers,Houston Rockets,14.31,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,2991235,Steven Adams,Philadelphia 76ers,Houston Rockets,4.3567,ROLLING_REBUILD_V0,6
-2026-11-28,401910050,3037789,Bogdan Bogdanovic,Philadelphia 76ers,Houston Rockets,3.905,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,3102529,Clint Capela,Philadelphia 76ers,Houston Rockets,3.28,ROLLING_REBUILD_V0,7
-2026-11-28,401910050,3136777,Jae'Sean Tate,Philadelphia 76ers,Houston Rockets,0.945,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,3202,Kevin Durant,Philadelphia 76ers,Houston Rockets,22.2,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4432639,Jabari Smith Jr.,Philadelphia 76ers,Houston Rockets,14.03,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4432827,Oscar Tshiebwe,Philadelphia 76ers,Houston Rockets,2.54,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4433192,Tari Eason,Philadelphia 76ers,Houston Rockets,9.505,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4592857,Isaiah Crawford,Philadelphia 76ers,Houston Rockets,2.74,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4684740,Amen Thompson,Philadelphia 76ers,Houston Rockets,17.99,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4711272,Reed Sheppard,Philadelphia 76ers,Houston Rockets,7.465,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4871144,Alperen Sengun,Philadelphia 76ers,Houston Rockets,21.175,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,5105837,Bruce Thornton,Philadelphia 76ers,Houston Rockets,1.995,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,1966,LeBron James,Houston Rockets,Philadelphia 76ers,19.605,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,2581018,Kentavious Caldwell-Pope,Houston Rockets,Philadelphia 76ers,6.28,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,3059318,Joel Embiid,Houston Rockets,Philadelphia 76ers,21.87,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,3904625,Tacko Fall,Houston Rockets,Philadelphia 76ers,1.2,ROLLING_REBUILD_V0,5
-2026-11-28,401910050,3912848,Dean Wade,Houston Rockets,Philadelphia 76ers,5.69,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,3917376,Jaylen Brown,Houston Rockets,Philadelphia 76ers,21.915,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4351851,Anfernee Simons,Houston Rockets,Philadelphia 76ers,12.41,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4431678,Tyrese Maxey,Houston Rockets,Philadelphia 76ers,22.375,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4432446,Jabari Walker,Houston Rockets,Philadelphia 76ers,7.655,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4711297,Justin Edwards,Houston Rockets,Philadelphia 76ers,1.805,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,4873090,Labaron Philon Jr.,Houston Rockets,Philadelphia 76ers,3.35,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,5105637,Adem Bona,Houston Rockets,Philadelphia 76ers,2.205,ROLLING_REBUILD_V0,10
-2026-11-28,401910050,5124612,VJ Edgecombe,Houston Rockets,Philadelphia 76ers,14.63,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,2995706,Mario Hezonja,Miami Heat,Cleveland Cavaliers,7.605,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3908809,Donovan Mitchell,Miami Heat,Cleveland Cavaliers,28.12,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3934723,Thomas Bryant,Miami Heat,Cleveland Cavaliers,7.485,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3992,James Harden,Miami Heat,Cleveland Cavaliers,22.26,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4066328,Jarrett Allen,Miami Heat,Cleveland Cavaliers,11.63,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4066757,Sam Merrill,Miami Heat,Cleveland Cavaliers,7.17,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4432158,Evan Mobley,Miami Heat,Cleveland Cavaliers,15.555,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4576087,Peyton Watson,Miami Heat,Cleveland Cavaliers,9.865,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4683747,Jaylon Tyson,Miami Heat,Cleveland Cavaliers,8.34,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4701233,Craig Porter Jr.,Miami Heat,Cleveland Cavaliers,3.1,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4702134,Norchad Omier,Miami Heat,Cleveland Cavaliers,3.7457,ROLLING_REBUILD_V0,7
+2026-11-29,401910054,5023693,Tyrese Proctor,Miami Heat,Cleveland Cavaliers,9.67,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,5041951,Meleek Thomas,Miami Heat,Cleveland Cavaliers,11.36,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,5177362,Riley Minix,Miami Heat,Cleveland Cavaliers,2.4,ROLLING_REBUILD_V0,5
+2026-11-29,401910054,2528210,Tim Hardaway Jr.,Cleveland Cavaliers,Miami Heat,3.22,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3032977,Giannis Antetokounmpo,Cleveland Cavaliers,Miami Heat,27.52,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3059319,Andrew Wiggins,Cleveland Cavaliers,Miami Heat,9.015,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3064482,Bobby Portis,Cleveland Cavaliers,Miami Heat,7.98,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,3899664,Simone Fontecchio,Cleveland Cavaliers,Miami Heat,4.98,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4066261,Bam Adebayo,Cleveland Cavaliers,Miami Heat,19.72,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4066993,Dru Smith,Cleveland Cavaliers,Miami Heat,1.8129,ROLLING_REBUILD_V0,7
+2026-11-29,401910054,4278053,Davion Mitchell,Cleveland Cavaliers,Miami Heat,17.785,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4278076,Nick Richards,Cleveland Cavaliers,Miami Heat,1.95,ROLLING_REBUILD_V0,9
+2026-11-29,401910054,4431772,Myron Gardner,Cleveland Cavaliers,Miami Heat,4.04,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4601025,Pelle Larsson,Cleveland Cavaliers,Miami Heat,11.6,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,4837356,Tre Donaldson,Cleveland Cavaliers,Miami Heat,1.8,ROLLING_REBUILD_V0,5
+2026-11-29,401910054,4997528,Nikola Jovic,Cleveland Cavaliers,Miami Heat,4.15,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,5107157,Ryan Conwell,Cleveland Cavaliers,Miami Heat,10.465,ROLLING_REBUILD_V0,10
+2026-11-29,401910054,6475,Klay Thompson,Cleveland Cavaliers,Miami Heat,13.585,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,2991070,Jerami Grant,Los Angeles Lakers,Memphis Grizzlies,11.52,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4065733,Ty Jerome,Los Angeles Lakers,Memphis Grizzlies,22.01,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4431785,Scotty Pippen Jr.,Los Angeles Lakers,Memphis Grizzlies,6.465,ROLLING_REBUILD_V0,6
+2026-11-29,401910051,4432810,Isaiah Stewart,Los Angeles Lakers,Memphis Grizzlies,10.585,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4433083,Cam Spencer,Los Angeles Lakers,Memphis Grizzlies,15.45,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4593016,Quinten Post,Los Angeles Lakers,Memphis Grizzlies,2.725,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4594326,Kris Murray,Los Angeles Lakers,Memphis Grizzlies,4.57,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4595400,Olivier-Maxence Prosper,Los Angeles Lakers,Memphis Grizzlies,8.015,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4600663,Zach Edey,Los Angeles Lakers,Memphis Grizzlies,9.035,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4683934,Jahmai Mashack,Los Angeles Lakers,Memphis Grizzlies,0.5711,ROLLING_REBUILD_V0,9
+2026-11-29,401910051,4684806,Taylor Hendricks,Los Angeles Lakers,Memphis Grizzlies,8.475,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4781746,Javon Small,Los Angeles Lakers,Memphis Grizzlies,9.655,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4903027,Cedric Coward,Los Angeles Lakers,Memphis Grizzlies,18.54,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,5041935,Cameron Boozer,Los Angeles Lakers,Memphis Grizzlies,16.765,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,5105550,GG Jackson,Los Angeles Lakers,Memphis Grizzlies,5.83,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,5112087,Jaylen Wells,Los Angeles Lakers,Memphis Grizzlies,12.36,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,5231919,Karim Lopez,Los Angeles Lakers,Memphis Grizzlies,1.3838,ROLLING_REBUILD_V0,8
+2026-11-29,401910051,3155535,Kevon Looney,Memphis Grizzlies,Los Angeles Lakers,1.5575,ROLLING_REBUILD_V0,8
+2026-11-29,401910051,3907498,Matisse Thybulle,Memphis Grizzlies,Los Angeles Lakers,7.075,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,3945274,Luka Doncic,Memphis Grizzlies,Los Angeles Lakers,33.115,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4066457,Austin Reaves,Memphis Grizzlies,Los Angeles Lakers,24.365,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4277811,Collin Sexton,Memphis Grizzlies,Los Angeles Lakers,11.525,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4278077,Jarred Vanderbilt,Memphis Grizzlies,Los Angeles Lakers,1.995,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4278580,Sandro Mamukelashvili,Memphis Grizzlies,Los Angeles Lakers,7.265,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4397014,Quentin Grimes,Memphis Grizzlies,Los Angeles Lakers,16.415,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4433136,Walker Kessler,Memphis Grizzlies,Los Angeles Lakers,12.775,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4433137,Ziaire Williams,Memphis Grizzlies,Los Angeles Lakers,6.215,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4592691,Jake LaRavia,Memphis Grizzlies,Los Angeles Lakers,7.085,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,4683774,Bronny James,Memphis Grizzlies,Los Angeles Lakers,0.9978,ROLLING_REBUILD_V0,9
+2026-11-29,401910051,4868423,Jaden Hardy,Memphis Grizzlies,Los Angeles Lakers,2.63,ROLLING_REBUILD_V0,10
+2026-11-29,401910051,5060631,Adou Thiero,Memphis Grizzlies,Los Angeles Lakers,1.5033,ROLLING_REBUILD_V0,6
+2026-11-29,401910051,5113969,Cameron Carr,Memphis Grizzlies,Los Angeles Lakers,3.1762,ROLLING_REBUILD_V0,8
+2026-11-29,401910052,3064560,Luke Kornet,Boston Celtics,San Antonio Spurs,5.285,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,3134916,Jordan McLaughlin,Boston Celtics,San Antonio Spurs,3.805,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4066259,De'Aaron Fox,Boston Celtics,San Antonio Spurs,9.235,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4395630,Devin Vassell,Boston Celtics,San Antonio Spurs,12.475,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4395723,Keldon Johnson,Boston Celtics,San Antonio Spurs,8.185,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4592479,Julian Champagnie,Boston Celtics,San Antonio Spurs,12.435,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4713010,David Jones Garcia,Boston Celtics,San Antonio Spurs,1.255,ROLLING_REBUILD_V0,8
+2026-11-29,401910052,4845367,Stephon Castle,Boston Celtics,San Antonio Spurs,20.395,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5037871,Dylan Harper,Boston Celtics,San Antonio Spurs,18.075,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5061568,Carter Bryant,Boston Celtics,San Antonio Spurs,3.85,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5104157,Victor Wembanyama,Boston Celtics,San Antonio Spurs,32.795,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5105809,Tarris Reed Jr.,Boston Celtics,San Antonio Spurs,2.535,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5107968,Ja'Kobi Gillespie,Boston Celtics,San Antonio Spurs,4.7967,ROLLING_REBUILD_V0,6
+2026-11-29,401910052,6578,Harrison Barnes,Boston Celtics,San Antonio Spurs,5.135,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,3078576,Derrick White,San Antonio Spurs,Boston Celtics,11.645,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,3195,Mike Conley,San Antonio Spurs,Boston Celtics,6.1783,ROLLING_REBUILD_V0,6
+2026-11-29,401910052,4065648,Jayson Tatum,San Antonio Spurs,Boston Celtics,26.94,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4065804,Sam Hauser,San Antonio Spurs,Boston Celtics,8.185,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4066354,Payton Pritchard,San Antonio Spurs,Boston Celtics,12.03,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4251,Paul George,San Antonio Spurs,Boston Celtics,18.44,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4277951,Luka Garza,San Antonio Spurs,Boston Celtics,4.55,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4351852,Mitchell Robinson,San Antonio Spurs,Boston Celtics,4.23,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4397251,Ron Harper Jr.,San Antonio Spurs,Boston Celtics,3.025,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4397424,Neemias Queta,San Antonio Spurs,Boston Celtics,12.05,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4593841,Baylor Scheierman,San Antonio Spurs,Boston Celtics,4.575,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,4683689,Jordan Walsh,San Antonio Spurs,Boston Celtics,3.23,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5142621,Chris Cenac Jr.,San Antonio Spurs,Boston Celtics,3.31,ROLLING_REBUILD_V0,10
+2026-11-29,401910052,5175647,Hugo Gonzalez,San Antonio Spurs,Boston Celtics,4.205,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,3133602,Svi Mykhailiuk,Phoenix Suns,Utah Jazz,13.305,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4065663,Josh Okogie,Phoenix Suns,Utah Jazz,3.42,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4065673,Tony Bradley,Phoenix Suns,Utah Jazz,2.28,ROLLING_REBUILD_V0,9
+2026-11-29,401910053,4066336,Lauri Markkanen,Phoenix Suns,Utah Jazz,17.5122,ROLLING_REBUILD_V0,9
+2026-11-29,401910053,4277919,Mo Bamba,Phoenix Suns,Utah Jazz,7.975,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4277961,Jaren Jackson Jr.,Phoenix Suns,Utah Jazz,16.4,ROLLING_REBUILD_V0,5
+2026-11-29,401910053,4397077,Jaxson Hayes,Phoenix Suns,Utah Jazz,10.485,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4432811,Josh Green,Phoenix Suns,Utah Jazz,5.075,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4433627,Keyonte George,Phoenix Suns,Utah Jazz,19.86,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4683766,Isaiah Collier,Phoenix Suns,Utah Jazz,5.45,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4684793,Kyle Filipowski,Phoenix Suns,Utah Jazz,5.615,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4873138,Ace Bailey,Phoenix Suns,Utah Jazz,13.99,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,5041955,Darryn Peterson,Phoenix Suns,Utah Jazz,16.275,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,5105839,Brice Sensabaugh,Phoenix Suns,Utah Jazz,12.815,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,3136193,Devin Booker,Utah Jazz,Phoenix Suns,25.09,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,3155526,Dillon Brooks,Utah Jazz,Phoenix Suns,14.735,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,3913174,Luke Kennard,Utah Jazz,Phoenix Suns,7.085,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4066268,Duop Reath,Utah Jazz,Phoenix Suns,3.8238,ROLLING_REBUILD_V0,8
+2026-11-29,401910053,4066383,Miles Bridges,Utah Jazz,Phoenix Suns,11.74,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4278402,Jordan Goodwin,Utah Jazz,Phoenix Suns,7.765,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4278585,Collin Gillespie,Utah Jazz,Phoenix Suns,12.725,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4280245,Jamaree Bouyea,Utah Jazz,Phoenix Suns,4.3022,ROLLING_REBUILD_V0,9
+2026-11-29,401910053,4437244,Jalen Green,Utah Jazz,Phoenix Suns,14.17,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4592714,Pat Spencer,Utah Jazz,Phoenix Suns,3.2933,ROLLING_REBUILD_V0,6
+2026-11-29,401910053,4601023,Oso Ighodaro,Utah Jazz,Phoenix Suns,6.48,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,4888725,Ryan Dunn,Utah Jazz,Phoenix Suns,3.795,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,5041953,Koa Peat,Utah Jazz,Phoenix Suns,2.945,ROLLING_REBUILD_V0,10
+2026-11-29,401910053,5105977,Rasheer Fleming,Utah Jazz,Phoenix Suns,1.8829,ROLLING_REBUILD_V0,7
+2026-11-29,401910053,5203685,Khaman Maluach,Utah Jazz,Phoenix Suns,8.48,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,2596112,Javonte Green,Orlando Magic,Detroit Pistons,8.97,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,3157465,Duncan Robinson,Orlando Magic,Detroit Pistons,16.995,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,3908845,John Collins,Orlando Magic,Detroit Pistons,12.74,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4066372,Kevin Huerter,Orlando Magic,Detroit Pistons,11.96,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4278562,Paul Reed,Orlando Magic,Detroit Pistons,11.5,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4395702,Isaiah Joe,Orlando Magic,Detroit Pistons,13.93,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4397449,Elijah Harkless,Orlando Magic,Detroit Pistons,4.955,ROLLING_REBUILD_V0,8
+2026-11-29,401910055,4397882,Tolu Smith,Orlando Magic,Detroit Pistons,1.605,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4432166,Cade Cunningham,Orlando Magic,Detroit Pistons,26.05,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4683771,Ronald Holland II,Orlando Magic,Detroit Pistons,6.385,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4684742,Ausar Thompson,Orlando Magic,Detroit Pistons,11.605,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4700852,Chaz Lanier,Orlando Magic,Detroit Pistons,3.53,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,5107199,Daniss Jenkins,Orlando Magic,Detroit Pistons,16.535,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,5107818,Isaac Jones,Orlando Magic,Detroit Pistons,0.9757,ROLLING_REBUILD_V0,7
+2026-11-29,401910055,5258459,Ebuka Okorie,Orlando Magic,Detroit Pistons,3.6486,ROLLING_REBUILD_V0,7
+2026-11-29,401910055,3133635,Jevon Carter,Detroit Pistons,Orlando Magic,6.95,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4066320,Desmond Bane,Detroit Pistons,Orlando Magic,17.435,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4277847,Wendell Carter Jr.,Detroit Pistons,Orlando Magic,11.6,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4278572,Jamal Cain,Detroit Pistons,Orlando Magic,3.01,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4348700,Goga Bitadze,Detroit Pistons,Orlando Magic,4.645,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4397204,Colin Castleton,Detroit Pistons,Orlando Magic,2.325,ROLLING_REBUILD_V0,6
+2026-11-29,401910055,4432165,Jalen Suggs,Detroit Pistons,Orlando Magic,9.285,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4566434,Franz Wagner,Detroit Pistons,Orlando Magic,26.54,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4593034,Alex Morales,Detroit Pistons,Orlando Magic,1.945,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4702382,Tristan da Silva,Detroit Pistons,Orlando Magic,14.67,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,4712849,Anthony Black,Detroit Pistons,Orlando Magic,14.31,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,5239561,Jase Richardson,Detroit Pistons,Orlando Magic,3.775,ROLLING_REBUILD_V0,10
+2026-11-29,401910055,6478,Nikola Vucevic,Detroit Pistons,Orlando Magic,6.31,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,2528426,Jordan Clarkson,Atlanta Hawks,New York Knicks,4.695,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,3062679,Josh Hart,Atlanta Hawks,New York Knicks,6.905,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,3136195,Karl-Anthony Towns,Atlanta Hawks,New York Knicks,21.295,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,3147657,Mikal Bridges,Atlanta Hawks,New York Knicks,11.495,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,3914044,Landry Shamet,Atlanta Hawks,New York Knicks,13.615,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,3934672,Jalen Brunson,Atlanta Hawks,New York Knicks,25.295,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,3934719,OG Anunoby,Atlanta Hawks,New York Knicks,15.53,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4277869,Jose Alvarado,Atlanta Hawks,New York Knicks,6.745,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4431823,Miles McBride,Atlanta Hawks,New York Knicks,5.76,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4432808,James Wiseman,Atlanta Hawks,New York Knicks,3.62,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4433225,Tyler Kolek,Atlanta Hawks,New York Knicks,4.73,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,5211983,Pacome Dadiet,Atlanta Hawks,New York Knicks,4.005,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,5289900,Mohamed Diawara,Atlanta Hawks,New York Knicks,2.39,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,6585,Andre Drummond,Atlanta Hawks,New York Knicks,2.69,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,2490149,CJ McCollum,New York Knicks,Atlanta Hawks,13.89,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,2578185,Dorian Finney-Smith,New York Knicks,Atlanta Hawks,0.6,ROLLING_REBUILD_V0,5
+2026-11-29,401910056,3146557,Jock Landale,New York Knicks,Atlanta Hawks,7.315,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4278039,Nickeil Alexander-Walker,New York Knicks,Atlanta Hawks,21.055,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4280151,Corey Kispert,New York Knicks,Atlanta Hawks,9.16,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4397020,Luguentz Dort,New York Knicks,Atlanta Hawks,10.005,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4397183,Aaron Wiggins,New York Knicks,Atlanta Hawks,13.17,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4431680,Onyeka Okongwu,New York Knicks,Atlanta Hawks,14.975,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4431941,RayJ Dennis,New York Knicks,Atlanta Hawks,4.6,ROLLING_REBUILD_V0,5
+2026-11-29,401910056,4701230,Jalen Johnson,New York Knicks,Atlanta Hawks,19.05,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4869342,Dyson Daniels,New York Knicks,Atlanta Hawks,8.39,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,4873201,Asa Newell,New York Knicks,Atlanta Hawks,3.9683,ROLLING_REBUILD_V0,6
+2026-11-29,401910056,5106262,Zuby Ejiofor,New York Knicks,Atlanta Hawks,4.58,ROLLING_REBUILD_V0,10
+2026-11-29,401910056,5149077,Kingston Flemings,New York Knicks,Atlanta Hawks,8.08,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,2993874,Kyle Anderson,Denver Nuggets,Toronto Raptors,1.61,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3134908,Jakob Poeltl,Denver Nuggets,Toronto Raptors,11.25,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4395625,RJ Barrett,Denver Nuggets,Toronto Raptors,20.12,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4395724,Immanuel Quickley,Denver Nuggets,Toronto Raptors,18.665,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4397784,Malachi Smith,Denver Nuggets,Toronto Raptors,5.2557,ROLLING_REBUILD_V0,7
+2026-11-29,401910057,4431684,Trayce Jackson-Davis,Denver Nuggets,Toronto Raptors,3.07,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4431893,Jamison Battle,Denver Nuggets,Toronto Raptors,10.07,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4432241,Jamal Shead,Denver Nuggets,Toronto Raptors,8.7,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4432737,Jaden Bradley,Denver Nuggets,Toronto Raptors,2.06,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4433134,Scottie Barnes,Denver Nuggets,Toronto Raptors,28.345,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4684272,Ja'Kobe Walter,Denver Nuggets,Toronto Raptors,12.5,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4702656,Alijah Martin,Denver Nuggets,Toronto Raptors,4.195,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,5093267,Collin Murray-Boyles,Denver Nuggets,Toronto Raptors,9.885,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,5149115,Allen Graves,Denver Nuggets,Toronto Raptors,7.845,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3064290,Aaron Gordon,Toronto Raptors,Denver Nuggets,10.82,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3112335,Nikola Jokic,Toronto Raptors,Denver Nuggets,24.595,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3135046,Tyus Jones,Toronto Raptors,Denver Nuggets,1.79,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3138196,Cameron Johnson,Toronto Raptors,Denver Nuggets,14.54,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3936299,Jamal Murray,Toronto Raptors,Denver Nuggets,27.135,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,3978,DeMar DeRozan,Toronto Raptors,Denver Nuggets,9.965,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4065813,Alpha Diallo,Toronto Raptors,Denver Nuggets,1.8129,ROLLING_REBUILD_V0,7
+2026-11-29,401910057,4277848,Marvin Bagley III,Toronto Raptors,Denver Nuggets,6.2,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4431767,Christian Braun,Toronto Raptors,Denver Nuggets,15.335,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4433607,DaRon Holmes II,Toronto Raptors,Denver Nuggets,1.4017,ROLLING_REBUILD_V0,6
+2026-11-29,401910057,4433629,Ryan Nembhard,Toronto Raptors,Denver Nuggets,3.2,ROLLING_REBUILD_V0,5
+2026-11-29,401910057,4565698,Bryce Hopkins,Toronto Raptors,Denver Nuggets,4.6,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4592427,Spencer Jones,Toronto Raptors,Denver Nuggets,3.45,ROLLING_REBUILD_V0,10
+2026-11-29,401910057,4698719,Trevon Brazile,Toronto Raptors,Denver Nuggets,3.505,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,3995,Jrue Holiday,New Orleans Pelicans,Portland Trail Blazers,14.745,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4066211,Robert Williams III,New Orleans Pelicans,Portland Trail Blazers,6.205,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4066399,Micah Potter,New Orleans Pelicans,Portland Trail Blazers,2.925,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4279888,Ja Morant,New Orleans Pelicans,Portland Trail Blazers,16.14,ROLLING_REBUILD_V0,6
+2026-11-29,401910058,4431736,Toumani Camara,New Orleans Pelicans,Portland Trail Blazers,11.14,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4578893,Vit Krejci,New Orleans Pelicans,Portland Trail Blazers,3.1378,ROLLING_REBUILD_V0,9
+2026-11-29,401910058,4592435,Branden Carlson,New Orleans Pelicans,Portland Trail Blazers,2.12,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4593043,John Tonje,New Orleans Pelicans,Portland Trail Blazers,3.1467,ROLLING_REBUILD_V0,6
+2026-11-29,401910058,4683021,Deni Avdija,New Orleans Pelicans,Portland Trail Blazers,26.49,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4683678,Scoot Henderson,New Orleans Pelicans,Portland Trail Blazers,13.115,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4703889,Jayson Kent,New Orleans Pelicans,Portland Trail Blazers,3.385,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4706557,Chris Youngblood,New Orleans Pelicans,Portland Trail Blazers,6.21,ROLLING_REBUILD_V0,6
+2026-11-29,401910058,5081727,Sidy Cissoko,New Orleans Pelicans,Portland Trail Blazers,9.865,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,5105565,Donovan Clingan,New Orleans Pelicans,Portland Trail Blazers,11.02,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,5217746,Yang Hansen,New Orleans Pelicans,Portland Trail Blazers,2.035,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,6606,Damian Lillard,New Orleans Pelicans,Portland Trail Blazers,22.245,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,3442,DeAndre Jordan,Portland Trail Blazers,New Orleans Pelicans,4.6367,ROLLING_REBUILD_V0,6
+2026-11-29,401910058,3907497,Dejounte Murray,Portland Trail Blazers,New Orleans Pelicans,12.2389,ROLLING_REBUILD_V0,9
+2026-11-29,401910058,4277813,Herbert Jones,Portland Trail Blazers,New Orleans Pelicans,7.735,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4277956,Jordan Poole,Portland Trail Blazers,New Orleans Pelicans,16.93,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4395628,Zion Williamson,Portland Trail Blazers,New Orleans Pelicans,22.465,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4397136,Saddiq Bey,Portland Trail Blazers,New Orleans Pelicans,14.415,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4397688,Trey Murphy III,Portland Trail Blazers,New Orleans Pelicans,17.205,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4431675,Trendon Watford,Portland Trail Blazers,New Orleans Pelicans,5.4267,ROLLING_REBUILD_V0,9
+2026-11-29,401910058,4576086,Bryce McGowens,Portland Trail Blazers,New Orleans Pelicans,3.875,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4683634,Bennedict Mathurin,Portland Trail Blazers,New Orleans Pelicans,4.435,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4683742,Julian Reese,Portland Trail Blazers,New Orleans Pelicans,1.0925,ROLLING_REBUILD_V0,8
+2026-11-29,401910058,4703115,Jaron Pierre Jr.,Portland Trail Blazers,New Orleans Pelicans,6.7022,ROLLING_REBUILD_V0,9
+2026-11-29,401910058,4869780,Derik Queen,Portland Trail Blazers,New Orleans Pelicans,11.725,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,4997538,Karlo Matkovic,Portland Trail Blazers,New Orleans Pelicans,2.59,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,5061589,Yves Missi,Portland Trail Blazers,New Orleans Pelicans,5.315,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,5144091,Jeremiah Fears,Portland Trail Blazers,New Orleans Pelicans,16.35,ROLLING_REBUILD_V0,10
+2026-11-29,401910058,5170947,AJ Johnson,Portland Trail Blazers,New Orleans Pelicans,1.5778,ROLLING_REBUILD_V0,9
+2026-11-29,401910059,2990969,Georges Niang,LA Clippers,Golden State Warriors,5.595,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,3134903,Gary Payton II,LA Clippers,Golden State Warriors,5.825,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,3213,Al Horford,LA Clippers,Golden State Warriors,3.535,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,3975,Stephen Curry,LA Clippers,Golden State Warriors,27.31,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4066436,De'Anthony Melton,LA Clippers,Golden State Warriors,10.075,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4397040,Brandon Williams,LA Clippers,Golden State Warriors,9.9,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4397886,Charles Bassey,LA Clippers,Golden State Warriors,10.965,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4433149,LJ Cryer,LA Clippers,Golden State Warriors,6.845,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4703396,Graham Ike,LA Clippers,Golden State Warriors,3.15,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4709138,Brandin Podziemski,LA Clippers,Golden State Warriors,15.245,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4897262,Will Richard,LA Clippers,Golden State Warriors,8.47,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4897449,Malevy Leons,LA Clippers,Golden State Warriors,1.345,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4997536,Gui Santos,LA Clippers,Golden State Warriors,8.915,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,5175737,Yaxel Lendeborg,LA Clippers,Golden State Warriors,15.945,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,6589,Draymond Green,LA Clippers,Golden State Warriors,4.21,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,2991139,Kris Dunn,Golden State Warriors,LA Clippers,6.14,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,3448,Brook Lopez,Golden State Warriors,LA Clippers,14.91,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,3936099,Derrick Jones Jr.,Golden State Warriors,LA Clippers,8.04,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4065778,Max Strus,Golden State Warriors,LA Clippers,7.935,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4066648,Rui Hachimura,Golden State Warriors,LA Clippers,14.975,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4396907,Darius Garland,Golden State Warriors,LA Clippers,19.98,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4398390,Jalen Pickett,Golden State Warriors,LA Clippers,2.3471,ROLLING_REBUILD_V0,7
+2026-11-29,401910059,4432170,Isaiah Jackson,Golden State Warriors,LA Clippers,5.455,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4702352,Kobe Sanders,Golden State Warriors,LA Clippers,3.91,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,4845363,Cam Christie,Golden State Warriors,LA Clippers,1.3589,ROLLING_REBUILD_V0,9
+2026-11-29,401910059,5075626,Baba Miller,Golden State Warriors,LA Clippers,3.9,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,5105832,Nick Martinelli,Golden State Warriors,LA Clippers,3.5114,ROLLING_REBUILD_V0,7
+2026-11-29,401910059,5106258,Gradey Dick,Golden State Warriors,LA Clippers,6.48,ROLLING_REBUILD_V0,10
+2026-11-29,401910059,5108024,Yanic Konan Niederhauser,Golden State Warriors,LA Clippers,3.2,ROLLING_REBUILD_V0,5
+2026-11-29,401910059,5254165,Keaton Wagler,Golden State Warriors,LA Clippers,8.81,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,3064440,Zach LaVine,Minnesota Timberwolves,Sacramento Kings,17.56,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,3155942,Domantas Sabonis,Minnesota Timberwolves,Sacramento Kings,16.24,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4065732,De'Andre Hunter,Minnesota Timberwolves,Sacramento Kings,16.49,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4066262,Malik Monk,Minnesota Timberwolves,Sacramento Kings,7.25,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4279318,Daeqwon Plowden,Minnesota Timberwolves,Sacramento Kings,3.205,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4395650,Leaky Black,Minnesota Timberwolves,Sacramento Kings,3.435,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4431679,Precious Achiuwa,Minnesota Timberwolves,Sacramento Kings,7.0,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4433174,Dylan Cardwell,Minnesota Timberwolves,Sacramento Kings,2.76,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4594327,Keegan Murray,Minnesota Timberwolves,Sacramento Kings,13.295,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4702384,Nique Clifford,Minnesota Timberwolves,Sacramento Kings,1.52,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4917149,Alex Karaban,Minnesota Timberwolves,Sacramento Kings,0.455,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,5106058,Emanuel Sharp,Minnesota Timberwolves,Sacramento Kings,4.72,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,5107897,Jonathan Mogbo,Minnesota Timberwolves,Sacramento Kings,4.2071,ROLLING_REBUILD_V0,7
+2026-11-29,401910060,5142620,Darius Acuff Jr.,Minnesota Timberwolves,Sacramento Kings,22.905,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,3032976,Rudy Gobert,Sacramento Kings,Minnesota Timberwolves,8.545,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,3136196,Trey Lyles,Sacramento Kings,Minnesota Timberwolves,6.735,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4397002,Ayo Dosunmu,Sacramento Kings,Minnesota Timberwolves,19.175,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4431671,Jaden McDaniels,Sacramento Kings,Minnesota Timberwolves,21.86,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4432247,Jaylen Clark,Sacramento Kings,Minnesota Timberwolves,5.405,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4432816,LaMelo Ball,Sacramento Kings,Minnesota Timberwolves,16.98,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4432847,Terrence Shannon Jr.,Sacramento Kings,Minnesota Timberwolves,13.255,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4433247,Jonathan Kuminga,Sacramento Kings,Minnesota Timberwolves,14.635,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4592492,Bones Hyland,Sacramento Kings,Minnesota Timberwolves,11.44,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,4592979,Zyon Pullin,Sacramento Kings,Minnesota Timberwolves,2.9743,ROLLING_REBUILD_V0,7
+2026-11-29,401910060,4594268,Anthony Edwards,Sacramento Kings,Minnesota Timberwolves,30.6,ROLLING_REBUILD_V0,5
+2026-11-29,401910060,4895758,Cody Williams,Sacramento Kings,Minnesota Timberwolves,0.0,ROLLING_REBUILD_V0,10
+2026-11-29,401910060,5061585,Isaiah Evans,Sacramento Kings,Minnesota Timberwolves,2.0856,ROLLING_REBUILD_V0,9
+2026-11-29,401910060,5279133,Joan Beringer,Sacramento Kings,Minnesota Timberwolves,2.915,ROLLING_REBUILD_V0,10
