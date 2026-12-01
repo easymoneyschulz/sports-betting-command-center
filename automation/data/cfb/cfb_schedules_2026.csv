@@ -821,59 +821,6 @@ away_id,away_score,away_team,completed,conference_game,game_id,home_id,home_scor
 197,30,Oklahoma State,True,True,401856870,9,27,Arizona State,False,2026-11-22T03:30Z
 328,24,Utah State,True,True,401860919,204,31,Oregon State,False,2026-11-22T03:30Z
 62,8,Hawai'i,True,True,401864541,2440,16,Nevada,False,2026-11-22T03:30Z
-87,0,Notre Dame,False,False,401858314,183,0,Syracuse,False,2026-11-28T17:00Z
-103,0,Boston College,False,True,401858311,2390,0,Miami,False,2026-11-28T17:00Z
-97,0,Louisville,False,False,401856761,96,0,Kentucky,False,2026-11-28T17:00Z
-130,0,Michigan,False,True,401858540,194,0,Ohio State,False,2026-11-28T17:00Z
-152,0,NC State,False,True,401858313,153,0,North Carolina,False,2026-11-28T17:00Z
-41,0,UConn,False,False,401861969,2751,0,Wyoming,False,2026-11-28T17:00Z
-2426,0,Navy,False,True,401862842,2429,0,Charlotte,False,2026-11-28T17:00Z
-2117,0,Central Michigan,False,True,401866474,2050,0,Ball State,False,2026-11-28T17:00Z
-2348,0,Louisiana Tech,False,True,401869954,290,0,Georgia Southern,False,2026-11-28T17:00Z
-356,0,Illinois,False,True,401858537,77,0,Northwestern,False,2026-11-28T17:30Z
-99,0,LSU,False,True,401856758,8,0,Arkansas,False,2026-11-28T17:45Z
-2226,0,Florida Atlantic,False,True,401862837,151,0,East Carolina,False,2026-11-28T18:00Z
-338,0,Kennesaw State,False,True,401870804,98,0,Western Kentucky,False,2026-11-28T18:00Z
-276,0,Marshall,False,True,401871102,2433,0,UL Monroe,False,2026-11-28T18:00Z
-2572,0,Southern Miss,False,True,401871103,295,0,Old Dominion,False,2026-11-28T18:00Z
-2116,0,UCF,False,True,401856875,38,0,Colorado,False,2026-11-28T19:00Z
-2306,0,Kansas State,False,True,401856878,66,0,Iowa State,False,2026-11-28T19:00Z
-349,0,Army,False,True,401862841,242,0,Rice,False,2026-11-28T19:00Z
-324,0,Coastal Carolina,False,True,401869947,256,0,James Madison,False,2026-11-28T19:00Z
-309,0,Louisiana,False,True,401869959,2247,0,Georgia State,False,2026-11-28T19:00Z
-2335,0,Liberty,False,True,401871063,2623,0,Missouri State,False,2026-11-28T19:00Z
-2534,0,Sam Houston,False,True,401871082,2229,0,Florida International,False,2026-11-28T19:00Z
-166,0,New Mexico State,False,True,401871083,2393,0,Middle Tennessee,False,2026-11-28T19:00Z
-2579,0,South Carolina,False,False,401856764,228,0,Clemson,False,2026-11-28T20:00Z
-258,0,Virginia,False,True,401858317,259,0,Virginia Tech,False,2026-11-28T20:00Z
-2653,0,Troy,False,True,401869939,2032,0,Arkansas State,False,2026-11-28T20:00Z
-59,0,Georgia Tech,False,False,401856760,61,0,Georgia,False,2026-11-28T20:30Z
-150,0,Duke,False,True,401858312,154,0,Wake Forest,False,2026-11-28T20:30Z
-30,0,USC,False,True,401858543,26,0,UCLA,False,2026-11-28T20:30Z
-2132,0,Cincinnati,False,True,401856876,252,0,BYU,False,2026-11-28T20:30Z
-2567,0,SMU,False,True,401858316,24,0,Stanford,False,2026-11-28T20:30Z
-213,0,Penn State,False,True,401858539,120,0,Maryland,False,2026-11-28T20:30Z
-2655,0,Tulane,False,True,401862839,58,0,South Florida,False,2026-11-28T20:30Z
-2638,0,UTEP,False,True,401864550,2459,0,Northern Illinois,False,2026-11-28T20:30Z
-113,0,Massachusetts,False,True,401866475,189,0,Bowling Green,False,2026-11-28T20:30Z
-55,0,Jacksonville State,False,True,401871062,48,0,Delaware,False,2026-11-28T20:30Z
-5,0,UAB,False,True,401862843,249,0,North Texas,False,2026-11-28T21:00Z
-201,0,Oklahoma,False,True,401856763,142,0,Missouri,False,2026-11-28T21:15Z
-127,0,Michigan State,False,True,401858542,164,0,Rutgers,False,2026-11-28T21:15Z
-68,0,Boise State,False,False,401860926,36,0,Colorado State,False,2026-11-28T23:00Z
-2305,0,Kansas,False,True,401856877,197,0,Oklahoma State,False,2026-11-28T23:15Z
-21,0,San Diego State,False,False,401860929,265,0,Washington State,False,2026-11-28T23:30Z
-2633,0,Tennessee,False,True,401856765,238,0,Vanderbilt,False,2026-11-29T00:00Z
-2509,0,Purdue,False,True,401858538,84,0,Indiana,False,2026-11-29T00:00Z
-2,0,Auburn,False,True,401856757,333,0,Alabama,False,2026-11-29T00:30Z
-264,0,Washington,False,True,401858541,2483,0,Oregon,False,2026-11-29T00:30Z
-221,0,Pittsburgh,False,True,401858315,25,0,California,False,2026-11-29T00:30Z
-9,0,Arizona State,False,True,401856873,12,0,Arizona,False,2026-11-29T02:00Z
-2440,0,Nevada,False,True,401864548,2439,0,UNLV,False,2026-11-29T02:00Z
-239,0,Baylor,False,True,401856874,248,0,Houston,False,2026-11-29T02:30Z
-326,0,Texas State,False,False,401860928,328,0,Utah State,False,2026-11-29T02:30Z
-204,0,Oregon State,False,False,401860927,278,0,Fresno State,False,2026-11-29T03:00Z
-16,0,Sacramento State,False,False,401864547,62,0,Hawai'i,False,2026-11-29T04:00Z
 2309,12,Kent State,True,True,401866470,2199,17,Eastern Michigan,False,2026-11-25T00:00Z
 193,28,Miami (OH),True,True,401866471,2711,24,Western Michigan,False,2026-11-25T00:00Z
 2628,27,TCU,True,True,401856879,2641,48,Texas Tech,False,2026-11-27T01:00Z
@@ -890,14 +837,67 @@ away_id,away_score,away_team,completed,conference_game,game_id,home_id,home_scor
 2449,38,North Dakota State,True,False,401864549,23,31,San José State,False,2026-11-27T20:30Z
 2005,19,Air Force,True,True,401864546,167,42,New Mexico,False,2026-11-27T21:30Z
 135,5,Minnesota,True,True,401858544,275,28,Wisconsin,False,2026-11-28T00:30Z
-55,0,Jacksonville State,False,False,401869535,2335,0,Liberty,False,2026-12-05T00:00Z
--2,0,TBD,False,False,401869546,-1,0,TBD,False,2026-12-05T00:00Z
+59,0,Georgia Tech,True,False,401856760,61,63,Georgia,False,2026-11-28T20:30Z
+87,52,Notre Dame,True,False,401858314,183,17,Syracuse,False,2026-11-28T17:00Z
+2633,26,Tennessee,True,True,401856765,238,12,Vanderbilt,False,2026-11-29T00:00Z
+2,30,Auburn,True,True,401856757,333,23,Alabama,False,2026-11-29T00:30Z
+103,11,Boston College,True,True,401858311,2390,45,Miami,False,2026-11-28T17:00Z
+150,7,Duke,True,True,401858312,154,31,Wake Forest,False,2026-11-28T20:30Z
+30,45,USC,True,True,401858543,26,10,UCLA,False,2026-11-28T20:30Z
+2132,10,Cincinnati,True,True,401856876,252,42,BYU,False,2026-11-28T20:30Z
+264,33,Washington,True,True,401858541,2483,27,Oregon,False,2026-11-29T00:30Z
+2509,14,Purdue,True,True,401858538,84,41,Indiana,False,2026-11-29T00:00Z
+9,21,Arizona State,True,True,401856873,12,42,Arizona,False,2026-11-29T02:00Z
+201,34,Oklahoma,True,True,401856763,142,31,Missouri,False,2026-11-28T21:15Z
+239,27,Baylor,True,True,401856874,248,30,Houston,False,2026-11-29T02:30Z
+97,21,Louisville,True,False,401856761,96,24,Kentucky,False,2026-11-28T17:00Z
+130,0,Michigan,True,True,401858540,194,45,Ohio State,False,2026-11-28T17:00Z
+152,6,NC State,True,True,401858313,153,35,North Carolina,False,2026-11-28T17:00Z
+41,17,UConn,True,False,401861969,2751,10,Wyoming,False,2026-11-28T17:00Z
+2426,28,Navy,True,True,401862842,2429,26,Charlotte,False,2026-11-28T17:00Z
+2117,17,Central Michigan,True,True,401866474,2050,10,Ball State,False,2026-11-28T17:00Z
+2348,3,Louisiana Tech,True,True,401869954,290,41,Georgia Southern,False,2026-11-28T17:00Z
+356,17,Illinois,True,True,401858537,77,31,Northwestern,False,2026-11-28T17:30Z
+99,25,LSU,True,True,401856758,8,10,Arkansas,False,2026-11-28T17:45Z
+2226,42,Florida Atlantic,True,True,401862837,151,16,East Carolina,False,2026-11-28T18:00Z
+338,35,Kennesaw State,True,True,401870804,98,31,Western Kentucky,False,2026-11-28T18:00Z
+276,27,Marshall,True,True,401871102,2433,17,UL Monroe,False,2026-11-28T18:00Z
+2572,27,Southern Miss,True,True,401871103,295,10,Old Dominion,False,2026-11-28T18:00Z
+2116,28,UCF,True,True,401856875,38,47,Colorado,False,2026-11-28T19:00Z
+2306,20,Kansas State,True,True,401856878,66,38,Iowa State,False,2026-11-28T19:00Z
+349,35,Army,True,True,401862841,242,17,Rice,False,2026-11-28T19:00Z
+324,10,Coastal Carolina,True,True,401869947,256,66,James Madison,False,2026-11-28T19:00Z
+309,40,Louisiana,True,True,401869959,2247,38,Georgia State,False,2026-11-28T19:00Z
+2335,52,Liberty,True,True,401871063,2623,29,Missouri State,False,2026-11-28T19:00Z
+2534,16,Sam Houston,True,True,401871082,2229,28,Florida International,False,2026-11-28T19:00Z
+166,35,New Mexico State,True,True,401871083,2393,49,Middle Tennessee,False,2026-11-28T19:00Z
+258,37,Virginia,True,True,401858317,259,13,Virginia Tech,False,2026-11-28T20:00Z
+2653,7,Troy,True,True,401869939,2032,21,Arkansas State,False,2026-11-28T20:00Z
+2579,17,South Carolina,True,False,401856764,228,21,Clemson,False,2026-11-28T20:10Z
+2567,34,SMU,True,True,401858316,24,35,Stanford,False,2026-11-28T20:30Z
+213,27,Penn State,True,True,401858539,120,26,Maryland,False,2026-11-28T20:30Z
+2655,24,Tulane,True,True,401862839,58,34,South Florida,False,2026-11-28T20:30Z
+2638,24,UTEP,True,True,401864550,2459,31,Northern Illinois,False,2026-11-28T20:30Z
+113,16,Massachusetts,True,True,401866475,189,13,Bowling Green,False,2026-11-28T20:30Z
+55,28,Jacksonville State,True,True,401871062,48,14,Delaware,False,2026-11-28T20:30Z
+5,8,UAB,True,True,401862843,249,23,North Texas,False,2026-11-28T21:00Z
+127,25,Michigan State,True,True,401858542,164,21,Rutgers,False,2026-11-28T21:15Z
+68,49,Boise State,True,False,401860926,36,28,Colorado State,False,2026-11-28T23:00Z
+2305,47,Kansas,True,True,401856877,197,49,Oklahoma State,False,2026-11-28T23:15Z
+21,14,San Diego State,True,False,401860929,265,20,Washington State,False,2026-11-28T23:30Z
+221,17,Pittsburgh,True,True,401858315,25,41,California,False,2026-11-29T00:30Z
+2440,14,Nevada,True,True,401864548,2439,34,UNLV,False,2026-11-29T02:00Z
+326,31,Texas State,True,False,401860928,328,37,Utah State,False,2026-11-29T02:30Z
+204,38,Oregon State,True,False,401860927,278,10,Fresno State,False,2026-11-29T03:00Z
+16,13,Sacramento State,True,False,401864547,62,16,Hawai'i,False,2026-11-29T04:00Z
+55,0,Jacksonville State,False,False,401869535,2335,0,Liberty,False,2026-12-04T23:00Z
+2348,0,Louisiana Tech,False,False,401869546,290,0,Georgia Southern,False,2026-12-05T00:00Z
 2641,0,Texas Tech,False,False,401869533,254,0,Utah,True,2026-12-05T01:00Z
 21,0,San Diego State,False,False,401869542,68,0,Boise State,False,2026-12-05T01:00Z
--2,0,TBD,False,False,401874049,-1,0,TBD,False,2026-12-05T02:00Z
+2449,0,North Dakota State,False,False,401874049,167,0,New Mexico,False,2026-12-05T02:00Z
 154,0,Wake Forest,False,False,401858318,2390,0,Miami,True,2026-12-05T17:00Z
 2649,0,Toledo,False,False,401869536,2084,0,Buffalo,True,2026-12-05T17:00Z
--2,0,TBD,False,False,401869545,61,0,Georgia,True,2026-12-05T21:00Z
--2,0,TBD,False,False,401869532,-1,0,TBD,False,2026-12-06T01:00Z
--2,0,TBD,False,False,401869534,-1,0,TBD,True,2026-12-06T01:00Z
+251,0,Texas,False,False,401869545,61,0,Georgia,True,2026-12-05T21:00Z
+84,0,Indiana,False,False,401869534,26,0,UCLA,True,2026-12-06T01:00Z
+249,0,North Texas,False,False,401869532,2636,0,UTSA,False,2026-12-06T01:00Z
 2426,0,Navy,False,True,401862844,349,0,Army,True,2026-12-12T20:00Z
