@@ -1,20 +1,9 @@
 {
-  "generated_at_utc": "2026-12-03T16:19:31.813441+00:00",
+  "generated_at_utc": "2026-12-06T14:47:12.150765+00:00",
   "strategy": "V3 five-leg TD long shot",
   "status": "PAPER_PICK",
   "reason": "Research candidate within target odds; not a recommended wager",
   "legs": [
-    {
-      "player_name": "E.Johnson",
-      "player_id": "00-0041013",
-      "game_id": "2026_13_KC_LA",
-      "team": "KC",
-      "opponent": "LA",
-      "td_probability": 0.5995,
-      "american_odds": 300,
-      "sportsbook": "draftkings",
-      "edge": 0.3495
-    },
     {
       "player_name": "C.Hubbard",
       "player_id": "00-0036555",
@@ -22,9 +11,42 @@
       "team": "CAR",
       "opponent": "MIN",
       "td_probability": 0.8765,
-      "american_odds": -125,
+      "american_odds": -135,
       "sportsbook": "draftkings",
-      "edge": 0.3209
+      "edge": 0.302
+    },
+    {
+      "player_name": "D.Smith",
+      "player_id": "00-0036912",
+      "game_id": "2026_13_PHI_ARI",
+      "team": "PHI",
+      "opponent": "ARI",
+      "td_probability": 0.5287,
+      "american_odds": 185,
+      "sportsbook": "draftkings",
+      "edge": 0.1778
+    },
+    {
+      "player_name": "T.Pollard",
+      "player_id": "00-0035261",
+      "game_id": "2026_13_WAS_TEN",
+      "team": "TEN",
+      "opponent": "WAS",
+      "td_probability": 0.6314,
+      "american_odds": -105,
+      "sportsbook": "draftkings",
+      "edge": 0.1193
+    },
+    {
+      "player_name": "J.Williams",
+      "player_id": "00-0036997",
+      "game_id": "2026_13_DAL_SEA",
+      "team": "DAL",
+      "opponent": "SEA",
+      "td_probability": 0.6769,
+      "american_odds": -130,
+      "sportsbook": "draftkings",
+      "edge": 0.1116
     },
     {
       "player_name": "J.Gibbs",
@@ -36,31 +58,9 @@
       "american_odds": -425,
       "sportsbook": "draftkings",
       "edge": 0.0941
-    },
-    {
-      "player_name": "J.Williams",
-      "player_id": "00-0036997",
-      "game_id": "2026_13_DAL_SEA",
-      "team": "DAL",
-      "opponent": "SEA",
-      "td_probability": 0.6769,
-      "american_odds": -145,
-      "sportsbook": "draftkings",
-      "edge": 0.085
-    },
-    {
-      "player_name": "B.Irving",
-      "player_id": "00-0039361",
-      "game_id": "2026_13_LAC_TB",
-      "team": "TB",
-      "opponent": "LAC",
-      "td_probability": 0.7674,
-      "american_odds": -215,
-      "sportsbook": "draftkings",
-      "edge": 0.0849
     }
   ],
-  "combined_american_odds": 2102,
-  "estimated_hit_probability_independence": 0.24661,
-  "estimated_profit_on_20": 420.36
+  "combined_american_odds": 2017,
+  "estimated_hit_probability_independence": 0.17897,
+  "estimated_profit_on_20": 403.38
 }
