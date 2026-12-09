@@ -1,197 +1,37 @@
 event_id,commence_time,home_team,away_team,player_name,sportsbook,market_line,over_price,under_price,odds_timestamp_utc
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Dyson Daniels,betmgm,10.5,135,-185,2026-12-09T01:58:42.330290Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jalen Johnson,betmgm,17.5,-120,-110,2026-12-09T01:59:11.114629Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Nickeil Alexander-Walker,betmgm,17.5,-135,100,2026-12-09T01:55:11.776980Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Derrick White,betmgm,17.5,105,-140,2026-12-09T01:58:42.330290Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jayson Tatum,betmgm,38.5,-125,-105,2026-12-09T01:58:42.330290Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Paul George,betmgm,11.5,-125,-105,2026-12-09T01:59:11.114629Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Payton Pritchard,betmgm,12.5,105,-140,2026-12-09T01:59:11.114629Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Aaron Wiggins (ATL),bovada,14.5,-120,-110,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Corey Kispert (ATL),bovada,12.5,-115,-115,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Derrick White (BOS),bovada,17.5,100,-130,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Dyson Daniels (ATL),bovada,10.5,-115,-115,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jalen Johnson (ATL),bovada,19.5,-110,-120,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jayson Tatum (BOS),bovada,34.5,-130,100,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jordan Walsh (BOS),bovada,2.5,265,-385,2026-12-09T01:55:14.968811Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Kingston Flemings (ATL),bovada,5.5,130,-170,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Mitchell Robinson (BOS),bovada,5.5,135,-175,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Neemias Queta (BOS),bovada,10.5,-125,-105,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Nickeil Alexander-Walker (ATL),bovada,18.5,-110,-120,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Onyeka Okongwu (ATL),bovada,19.5,-135,105,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Paul George (BOS),bovada,12.5,-120,-110,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Payton Pritchard (BOS),bovada,13.5,-150,115,2026-12-09T01:59:40.505114Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Sam Hauser (BOS),bovada,4.5,-130,100,2026-12-09T01:58:15.473272Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Zuby Ejiofor (ATL),bovada,1.5,-185,140,2026-12-09T01:55:14.968811Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Derrick White,draftkings,16.5,-130,100,2026-12-09T01:58:16.586143Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jayson Tatum,draftkings,38.5,-110,-120,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Paul George,draftkings,11.5,-130,100,2026-12-09T01:58:16.586143Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Dyson Daniels,draftkings,9.5,-210,160,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jalen Johnson,draftkings,18.5,100,-130,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Nickeil Alexander-Walker,draftkings,18.5,-105,-125,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Neemias Queta,draftkings,10.5,105,-135,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Payton Pritchard,draftkings,12.5,-130,100,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Aaron Wiggins,draftkings,19.5,-105,-125,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Kingston Flemings,draftkings,5.5,105,-135,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Onyeka Okongwu,draftkings,21.5,-145,114,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Corey Kispert,draftkings,11.5,-115,-115,2026-12-09T01:59:16.846766Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Baylor Scheierman,draftkings,3.5,-120,-110,2026-12-09T01:57:16.752420Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jayson Tatum,fanduel,38.5,-146,110,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Jalen Johnson,fanduel,18.5,-112,-118,2026-12-09T01:59:21.151560Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Paul George,fanduel,11.5,-128,-104,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Nickeil Alexander-Walker,fanduel,18.5,-108,-122,2026-12-09T01:59:33.149967Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Dyson Daniels,fanduel,10.5,154,-210,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Derrick White,fanduel,17.5,-104,-128,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Payton Pritchard,fanduel,12.5,104,-138,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Onyeka Okongwu,fanduel,22.5,-125,-106,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Neemias Queta,fanduel,10.5,134,-180,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Kingston Flemings,fanduel,5.5,116,-154,2026-12-09T01:58:58.106226Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Aaron Wiggins,fanduel,19.5,-130,-102,2026-12-09T01:59:21.151560Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Mitchell Robinson,fanduel,5.5,118,-158,2026-12-09T01:59:35.515570Z
-991179,2026-12-09T00:12:45Z,Atlanta Hawks,Boston Celtics,Corey Kispert,fanduel,10.5,-136,102,2026-12-09T01:58:56.124153Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer,betmgm,16.5,-115,-115,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward,betmgm,17.5,-111,-120,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox,betmgm,12.5,-155,115,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell,betmgm,10.5,-135,100,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper,betmgm,19.5,-105,-125,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart,betmgm,9.5,-105,-125,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells,betmgm,10.5,-105,-125,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie,betmgm,7.5,-140,105,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson,betmgm,6.5,-135,100,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle,betmgm,16.5,-110,-120,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks,betmgm,7.5,-110,-120,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama,betmgm,30.5,-110,-120,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey,betmgm,8.5,-125,-105,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray,betmgm,6.5,-105,-125,2026-12-09T01:57:24.131812Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer,betrivers,16.5,-114,-118,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward,betrivers,16.5,-127,-108,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox,betrivers,13.5,-115,-117,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell,betrivers,10.5,-127,-107,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper,betrivers,18.5,-118,-114,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart,betrivers,9.5,-115,-118,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells,betrivers,9.5,-132,-103,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie,betrivers,8.5,-106,-127,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson,betrivers,6.5,-115,-117,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray,betrivers,6.5,-113,-121,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks,betrivers,7.5,-112,-121,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama,betrivers,29.5,-120,-113,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey,betrivers,8.5,-115,-117,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle,betrivers,15.5,-127,-108,2026-12-09T01:56:22.967914Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,10.5,-275,200,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,10.5,-145,110,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,10.5,120,-160,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,10.5,105,-135,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie (SAS),bovada,10.5,170,-230,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,10.5,145,-190,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,11.5,-190,145,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,11.5,-105,-125,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,11.5,155,-210,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,11.5,140,-185,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,12.5,-145,110,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,12.5,125,-165,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,12.5,180,-245,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,13.5,-260,190,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,13.5,-110,-120,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,13.5,165,-220,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,13.5,-245,180,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,14.5,-190,145,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,14.5,-230,170,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,14.5,120,-160,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,14.5,210,-290,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,14.5,-185,140,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,15.5,-150,115,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,15.5,-170,130,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,15.5,150,-200,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,15.5,-280,205,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,15.5,-145,110,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,16.5,-115,-115,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,16.5,-130,100,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,16.5,190,-260,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,16.5,-215,160,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,16.5,-110,-120,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,17.5,110,-145,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,17.5,-105,-125,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,17.5,-165,125,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,17.5,115,-150,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,18.5,120,-160,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,18.5,-130,100,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,18.5,145,-190,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,19.5,150,-200,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,19.5,-105,-125,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,19.5,180,-245,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,20.5,120,-160,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,21.5,145,-190,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper (SAS),bovada,22.5,180,-245,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,26.5,-250,185,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,27.5,-200,150,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,28.5,-165,125,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,29.5,-135,105,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,30.5,-115,-115,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,31.5,105,-135,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,32.5,125,-165,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,33.5,145,-190,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,34.5,175,-240,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray (MEM),bovada,4.5,-280,205,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson (SAS),bovada,5.5,-220,165,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray (MEM),bovada,5.5,-180,135,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks (MEM),bovada,5.5,-260,190,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie (SAS),bovada,6.5,-230,170,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson (SAS),bovada,6.5,-145,110,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray (MEM),bovada,6.5,-120,-110,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks (MEM),bovada,6.5,-170,130,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,6.5,-280,205,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,7.5,-230,170,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,7.5,-260,190,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie (SAS),bovada,7.5,-150,115,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson (SAS),bovada,7.5,100,-130,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray (MEM),bovada,7.5,120,-160,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks (MEM),bovada,7.5,-120,-110,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,7.5,-185,140,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,8.5,-275,200,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,8.5,-160,120,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,8.5,-185,140,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie (SAS),bovada,8.5,-110,-120,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson (SAS),bovada,8.5,140,-185,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray (MEM),bovada,8.5,165,-220,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks (MEM),bovada,8.5,115,-150,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,8.5,-130,100,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,9.5,-190,145,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,9.5,-115,-115,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,9.5,-130,100,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie (SAS),bovada,9.5,125,-165,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson (SAS),bovada,9.5,190,-260,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks (MEM),bovada,9.5,160,-215,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,9.5,105,-135,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,35.5,205,-280,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,11.5,190,-260,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,18.5,135,-180,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,19.5,170,-230,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,12.5,205,-280,2026-12-09T01:58:38.134733Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,20.5,185,-250,2026-12-09T01:59:35.910426Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama,draftkings,30.5,-113,-113,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox,draftkings,13.5,-111,-115,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell,draftkings,11.5,-105,-121,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper,draftkings,19.5,-107,-119,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie,draftkings,8.5,-109,-117,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson,draftkings,7.5,100,-127,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle,draftkings,16.5,-109,-117,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer,draftkings,16.5,-118,-108,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward,draftkings,17.5,-108,-118,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart,draftkings,9.5,-112,-114,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells,draftkings,10.5,-103,-123,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray,draftkings,6.5,-113,-113,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks,draftkings,7.5,-116,-110,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey,draftkings,9.5,-105,-121,2026-12-09T01:59:19.001647Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox,fanduel,13.5,-108,-118,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell,fanduel,11.5,-115,-111,2026-12-09T01:59:26.204276Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Dylan Harper,fanduel,19.5,100,-128,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle,fanduel,15.5,-115,-111,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama,fanduel,30.5,-104,-122,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie,fanduel,8.5,100,-128,2026-12-09T01:59:26.204276Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson,fanduel,6.5,-128,100,2026-12-09T01:59:26.204276Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward,fanduel,16.5,-128,100,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray,fanduel,6.5,-113,-113,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey,fanduel,9.5,100,-128,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells,fanduel,9.5,-128,100,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer,fanduel,16.5,-104,-122,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart,fanduel,9.5,-113,-113,2026-12-09T01:59:16.990348Z
-991719,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks,fanduel,7.5,-111,-115,2026-12-09T01:59:16.990348Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox (SAS),bovada,14.5,100,-130,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell (SAS),bovada,15.5,110,-145,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart (MEM),bovada,8.5,-150,115,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie (SAS),bovada,6.5,100,-130,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson (SAS),bovada,8.5,100,-130,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle (SAS),bovada,13.5,-120,-110,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama (SAS),bovada,39.5,-115,-115,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey (MEM),bovada,5.5,105,-135,2026-12-09T04:36:31.666221Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer (MEM),bovada,16.5,-110,-120,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward (MEM),bovada,11.5,105,-135,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells (MEM),bovada,9.5,-115,-115,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray (MEM),bovada,4.5,-165,125,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks (MEM),bovada,5.5,-110,-120,2026-12-09T04:36:51.313664Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama,draftkings,36.5,-130,100,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox,draftkings,14.5,-115,-115,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell,draftkings,15.5,-130,100,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie,draftkings,5.5,-145,114,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson,draftkings,6.5,-125,-105,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle,draftkings,18.5,100,-130,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer,draftkings,16.5,105,-135,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward,draftkings,13.5,-115,-115,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart,draftkings,10.5,-130,100,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks,draftkings,6.5,-120,-110,2026-12-09T04:36:41.013133Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,De'Aaron Fox,fanduel,14.5,-136,102,2026-12-09T04:36:49.233152Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Devin Vassell,fanduel,15.5,-146,110,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Stephon Castle,fanduel,18.5,102,-136,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Victor Wembanyama,fanduel,36.5,102,-136,2026-12-09T04:36:49.233152Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Julian Champagnie,fanduel,5.5,-112,-118,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Keldon Johnson,fanduel,6.5,-132,100,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Cedric Coward,fanduel,12.5,-136,102,2026-12-09T04:36:49.233152Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Kris Murray,fanduel,3.5,130,-174,2026-12-09T04:35:07.782879Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Zach Edey,fanduel,4.5,-158,118,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Jaylen Wells,fanduel,8.5,-144,108,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Cam Spencer,fanduel,16.5,-102,-130,2026-12-09T04:36:52.809781Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Isaiah Stewart,fanduel,10.5,-106,-125,2026-12-09T04:36:49.233152Z
+991719,2026-12-09T02:48:15Z,Memphis Grizzlies,San Antonio Spurs,Taylor Hendricks,fanduel,6.5,-106,-122,2026-12-09T04:36:52.809781Z
