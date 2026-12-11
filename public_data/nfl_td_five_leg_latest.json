@@ -1,66 +1,66 @@
 {
-  "generated_at_utc": "2026-12-06T14:47:12.150765+00:00",
+  "generated_at_utc": "2026-12-11T06:54:02.009255+00:00",
   "strategy": "V3 five-leg TD long shot",
   "status": "PAPER_PICK",
   "reason": "Research candidate within target odds; not a recommended wager",
   "legs": [
     {
+      "player_name": "E.Johnson",
+      "player_id": "00-0041013",
+      "game_id": "2026_14_KC_CIN",
+      "team": "KC",
+      "opponent": "CIN",
+      "td_probability": 0.448,
+      "american_odds": 425,
+      "sportsbook": "draftkings",
+      "edge": 0.2575
+    },
+    {
       "player_name": "C.Hubbard",
       "player_id": "00-0036555",
-      "game_id": "2026_13_CAR_MIN",
+      "game_id": "2026_14_NO_CAR",
       "team": "CAR",
-      "opponent": "MIN",
-      "td_probability": 0.8765,
-      "american_odds": -135,
+      "opponent": "NO",
+      "td_probability": 0.8196,
+      "american_odds": -180,
       "sportsbook": "draftkings",
-      "edge": 0.302
+      "edge": 0.1767
     },
     {
-      "player_name": "D.Smith",
-      "player_id": "00-0036912",
-      "game_id": "2026_13_PHI_ARI",
-      "team": "PHI",
-      "opponent": "ARI",
-      "td_probability": 0.5287,
-      "american_odds": 185,
+      "player_name": "B.Irving",
+      "player_id": "00-0039361",
+      "game_id": "2026_14_TB_BAL",
+      "team": "TB",
+      "opponent": "BAL",
+      "td_probability": 0.7739,
+      "american_odds": -155,
       "sportsbook": "draftkings",
-      "edge": 0.1778
+      "edge": 0.166
     },
     {
-      "player_name": "T.Pollard",
-      "player_id": "00-0035261",
-      "game_id": "2026_13_WAS_TEN",
-      "team": "TEN",
-      "opponent": "WAS",
-      "td_probability": 0.6314,
-      "american_odds": -105,
+      "player_name": "B.Robinson",
+      "player_id": "00-0038542",
+      "game_id": "2026_14_ATL_CLE",
+      "team": "ATL",
+      "opponent": "CLE",
+      "td_probability": 0.6637,
+      "american_odds": -125,
       "sportsbook": "draftkings",
-      "edge": 0.1193
-    },
-    {
-      "player_name": "J.Williams",
-      "player_id": "00-0036997",
-      "game_id": "2026_13_DAL_SEA",
-      "team": "DAL",
-      "opponent": "SEA",
-      "td_probability": 0.6769,
-      "american_odds": -130,
-      "sportsbook": "draftkings",
-      "edge": 0.1116
+      "edge": 0.1081
     },
     {
       "player_name": "J.Gibbs",
       "player_id": "00-0039139",
-      "game_id": "2026_13_DET_ATL",
+      "game_id": "2026_14_TEN_DET",
       "team": "DET",
-      "opponent": "ATL",
-      "td_probability": 0.9037,
-      "american_odds": -425,
+      "opponent": "TEN",
+      "td_probability": 0.8611,
+      "american_odds": -550,
       "sportsbook": "draftkings",
-      "edge": 0.0941
+      "edge": 0.0149
     }
   ],
-  "combined_american_odds": 2017,
-  "estimated_hit_probability_independence": 0.17897,
-  "estimated_profit_on_20": 403.38
+  "combined_american_odds": 2758,
+  "estimated_hit_probability_independence": 0.16238,
+  "estimated_profit_on_20": 551.62
 }
