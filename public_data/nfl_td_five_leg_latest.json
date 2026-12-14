@@ -1,66 +1,7 @@
 {
-  "generated_at_utc": "2026-12-11T06:54:02.009255+00:00",
+  "generated_at_utc": "2026-12-14T04:55:58.412315+00:00",
   "strategy": "V3 five-leg TD long shot",
-  "status": "PAPER_PICK",
-  "reason": "Research candidate within target odds; not a recommended wager",
-  "legs": [
-    {
-      "player_name": "E.Johnson",
-      "player_id": "00-0041013",
-      "game_id": "2026_14_KC_CIN",
-      "team": "KC",
-      "opponent": "CIN",
-      "td_probability": 0.448,
-      "american_odds": 425,
-      "sportsbook": "draftkings",
-      "edge": 0.2575
-    },
-    {
-      "player_name": "C.Hubbard",
-      "player_id": "00-0036555",
-      "game_id": "2026_14_NO_CAR",
-      "team": "CAR",
-      "opponent": "NO",
-      "td_probability": 0.8196,
-      "american_odds": -180,
-      "sportsbook": "draftkings",
-      "edge": 0.1767
-    },
-    {
-      "player_name": "B.Irving",
-      "player_id": "00-0039361",
-      "game_id": "2026_14_TB_BAL",
-      "team": "TB",
-      "opponent": "BAL",
-      "td_probability": 0.7739,
-      "american_odds": -155,
-      "sportsbook": "draftkings",
-      "edge": 0.166
-    },
-    {
-      "player_name": "B.Robinson",
-      "player_id": "00-0038542",
-      "game_id": "2026_14_ATL_CLE",
-      "team": "ATL",
-      "opponent": "CLE",
-      "td_probability": 0.6637,
-      "american_odds": -125,
-      "sportsbook": "draftkings",
-      "edge": 0.1081
-    },
-    {
-      "player_name": "J.Gibbs",
-      "player_id": "00-0039139",
-      "game_id": "2026_14_TEN_DET",
-      "team": "DET",
-      "opponent": "TEN",
-      "td_probability": 0.8611,
-      "american_odds": -550,
-      "sportsbook": "draftkings",
-      "edge": 0.0149
-    }
-  ],
-  "combined_american_odds": 2758,
-  "estimated_hit_probability_independence": 0.16238,
-  "estimated_profit_on_20": 551.62
+  "status": "NO_PLAY",
+  "reason": "Fewer than five eligible players from distinct games at one sportsbook",
+  "legs": []
 }
