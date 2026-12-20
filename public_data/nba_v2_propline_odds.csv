@@ -1,561 +1,214 @@
 event_id,commence_time,home_team,away_team,player_name,sportsbook,market_line,over_price,under_price,odds_timestamp_utc
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White,betmgm,19.5,-105,-125,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija,betmgm,24.5,-115,-115,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan,betmgm,9.5,-135,100,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams,betmgm,5.5,-125,-105,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen,betmgm,12.5,-135,100,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant,betmgm,19.5,-111,-120,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate,betmgm,8.5,-125,-105,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid,betmgm,16.5,-105,-125,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara,betmgm,13.5,-105,-125,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller,betmgm,19.5,-110,-120,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson,betmgm,6.5,-120,-110,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ryan Kalkbrenner,betmgm,3.5,-200,145,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko,betmgm,6.5,115,-155,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday,betmgm,10.5,-120,-110,2026-12-19T22:50:06.360990Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White,betrivers,19.5,-121,-112,2026-12-19T22:49:54.220157Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija,betrivers,24.5,-117,-115,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan,betrivers,10.5,100,-136,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams,betrivers,6.5,-110,-122,2026-12-19T22:49:54.220157Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen,betrivers,13.5,-108,-125,2026-12-19T22:49:54.220157Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant,betrivers,19.5,-112,-121,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday,betrivers,10.5,-117,-115,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate,betrivers,9.5,-110,-122,2026-12-19T22:49:54.220157Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid,betrivers,16.5,-104,-130,2026-12-19T22:49:54.220157Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko,betrivers,6.5,100,-136,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara,betrivers,12.5,-122,-110,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller,betrivers,19.5,-118,-114,2026-12-19T22:49:54.220157Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Scoot Henderson,betrivers,10.5,-114,-118,2026-12-19T22:48:47.535686Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan (POR),bovada,10.5,100,-130,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate (CHA),bovada,10.5,155,-210,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,10.5,-260,190,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan (POR),bovada,11.5,130,-170,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,11.5,-180,135,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,11.5,-185,140,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan (POR),bovada,12.5,175,-240,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,12.5,-130,100,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,12.5,-135,105,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,13.5,100,-130,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,13.5,-105,-125,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,14.5,130,-170,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,14.5,-145,110,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,14.5,120,-160,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,15.5,165,-220,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,15.5,-110,-120,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,15.5,155,-210,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,16.5,210,-290,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,16.5,-260,190,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,16.5,115,-150,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara (POR),bovada,16.5,200,-275,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,17.5,-200,150,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,17.5,150,-200,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,18.5,-130,100,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,18.5,-160,120,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,18.5,185,-250,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,19.5,-105,-125,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,19.5,-125,-105,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,20.5,120,-160,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,20.5,-260,190,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,20.5,100,-130,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,21.5,145,-190,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,21.5,-210,155,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,21.5,125,-165,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,22.5,180,-245,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,22.5,-165,125,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,22.5,150,-200,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,23.5,-135,105,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant (POR),bovada,23.5,185,-250,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,24.5,-110,-120,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,25.5,110,-145,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,26.5,135,-180,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,27.5,165,-220,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija (POR),bovada,28.5,200,-275,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams (CHA),bovada,6.5,105,-135,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate (CHA),bovada,6.5,-250,185,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams (CHA),bovada,7.5,150,-200,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate (CHA),bovada,7.5,-170,130,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan (POR),bovada,8.5,-190,145,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams (CHA),bovada,8.5,210,-290,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate (CHA),bovada,8.5,-120,-110,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan (POR),bovada,9.5,-135,105,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate (CHA),bovada,9.5,115,-150,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday (POR),bovada,10.5,-130,100,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday (POR),bovada,11.5,105,-135,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday (POR),bovada,12.5,135,-180,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday (POR),bovada,13.5,175,-240,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko (POR),bovada,5.5,-130,100,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko (POR),bovada,6.5,115,-150,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko (POR),bovada,7.5,160,-215,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday (POR),bovada,8.5,-260,190,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday (POR),bovada,9.5,-180,135,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate (CHA),bovada,11.5,205,-280,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams (CHA),bovada,5.5,-135,105,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,13.5,-185,140,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko (POR),bovada,4.5,-200,150,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen (CHA),bovada,10.5,-240,175,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid (CHA),bovada,12.5,-250,185,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,16.5,-230,170,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,16.5,-215,160,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,17.5,-180,135,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,17.5,-165,125,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,18.5,-135,105,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,19.5,-110,-120,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,20.5,115,-150,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,21.5,140,-185,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,22.5,170,-230,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller (CHA),bovada,23.5,210,-290,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ryan Kalkbrenner (CHA),bovada,2.5,-250,185,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ryan Kalkbrenner (CHA),bovada,3.5,-145,110,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams (CHA),bovada,4.5,-215,160,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ryan Kalkbrenner (CHA),bovada,4.5,110,-145,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ryan Kalkbrenner (CHA),bovada,5.5,165,-220,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson (CHA),bovada,6.5,-110,-120,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson (CHA),bovada,7.5,130,-170,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson (CHA),bovada,8.5,180,-245,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson (CHA),bovada,5.5,-165,125,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson (CHA),bovada,4.5,-260,190,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan (POR),bovada,7.5,-280,205,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White (CHA),bovada,15.5,-280,205,2026-12-19T22:49:11.631896Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White,draftkings,19.5,-103,-124,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams,draftkings,5.5,-133,104,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen,draftkings,12.5,-126,-101,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabate,draftkings,8.5,-118,-108,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid,draftkings,15.5,-106,-120,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija,draftkings,24.5,-111,-115,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan,draftkings,10.5,-102,-125,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant,draftkings,19.5,-124,-103,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara,draftkings,12.5,-115,-110,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko,draftkings,5.5,-128,100,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday,draftkings,11.5,100,-128,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ryan Kalkbrenner,draftkings,4.5,109,-139,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller,draftkings,19.5,-107,-119,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Christian Anderson,draftkings,6.5,-108,-118,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Scoot Henderson,draftkings,10.5,-114,-111,2026-12-19T22:50:46.466633Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Deni Avdija,fanduel,24.5,-106,-120,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Donovan Clingan,fanduel,10.5,-106,-120,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Ja Morant,fanduel,19.5,-111,-115,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Toumani Camara,fanduel,12.5,-108,-118,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Coby White,fanduel,19.5,-108,-118,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grant Williams,fanduel,6.5,-102,-125,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Grayson Allen,fanduel,13.5,-104,-122,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Moussa Diabaté,fanduel,9.5,-106,-120,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Naz Reid,fanduel,16.5,100,-128,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Jrue Holiday,fanduel,10.5,-122,-104,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Sidy Cissoko,fanduel,5.5,-120,-106,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Brandon Miller,fanduel,19.5,-108,-118,2026-12-19T22:50:47.378195Z
-988179,2026-12-19T23:00:00Z,Charlotte Hornets,Portland Trail Blazers,Scoot Henderson,fanduel,10.5,-120,-106,2026-12-19T22:50:47.378195Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane,betmgm,19.5,-120,-110,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels,betmgm,10.5,-115,-115,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze,betmgm,9.5,-115,-115,2026-12-19T22:46:15.951249Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs,betmgm,16.5,-105,-125,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings,betmgm,12.5,-125,-105,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort,betmgm,12.5,-115,-115,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker,betmgm,23.5,-115,-115,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu,betmgm,15.5,-110,-120,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva,betmgm,13.5,-115,-115,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr.,betmgm,10.5,-111,-120,2026-12-19T22:46:15.951249Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black,betmgm,14.5,-105,-125,2026-12-19T22:46:15.951249Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert,betmgm,11.5,-130,-105,2026-12-19T22:49:25.864740Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black,betrivers,14.5,-113,-120,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert,betrivers,12.5,-125,-108,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane,betrivers,19.5,-112,-121,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels,betrivers,10.5,-124,-109,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze,betrivers,9.5,-110,-122,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs,betrivers,15.5,-130,-105,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings,betrivers,13.5,-106,-129,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort,betrivers,12.5,-109,-124,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker,betrivers,23.5,-118,-114,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu,betrivers,14.5,-117,-115,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva,betrivers,13.5,-107,-127,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr.,betrivers,10.5,-108,-125,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr.,betrivers,10.5,-122,-110,2026-12-19T22:50:55.708515Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert (ATL),bovada,10.5,-230,170,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels (ATL),bovada,10.5,-125,-105,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze (ORL),bovada,10.5,120,-160,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,10.5,-245,180,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,10.5,-200,150,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr. (ORL),bovada,10.5,-120,-110,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,11.5,-275,200,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert (ATL),bovada,11.5,-165,125,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels (ATL),bovada,11.5,105,-135,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze (ORL),bovada,11.5,155,-210,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,11.5,-180,135,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,11.5,-145,110,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,11.5,-215,160,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr. (ORL),bovada,11.5,110,-145,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,12.5,-200,150,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert (ATL),bovada,12.5,-125,-105,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels (ATL),bovada,12.5,140,-185,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze (ORL),bovada,12.5,205,-280,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,12.5,-130,100,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,12.5,-110,-120,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,12.5,-240,175,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,12.5,-160,120,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr. (ORL),bovada,12.5,145,-190,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,13.5,-150,115,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert (ATL),bovada,13.5,105,-135,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels (ATL),bovada,13.5,180,-245,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,13.5,-230,170,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,13.5,100,-130,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,13.5,120,-160,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,13.5,-180,135,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,13.5,-120,-110,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr. (ORL),bovada,13.5,190,-260,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,14.5,-115,-115,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert (ATL),bovada,14.5,135,-180,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,14.5,-170,130,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,14.5,130,-170,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,14.5,155,-210,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,14.5,-135,105,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,14.5,110,-145,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,15.5,110,-145,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert (ATL),bovada,15.5,170,-230,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,15.5,-135,105,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,15.5,165,-220,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,15.5,-105,-125,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,15.5,140,-185,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,16.5,140,-185,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,16.5,-250,185,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,16.5,-105,-125,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings (ATL),bovada,16.5,210,-290,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,16.5,120,-160,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,16.5,175,-240,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black (ORL),bovada,17.5,180,-245,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,17.5,-190,145,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,17.5,120,-160,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,17.5,150,-200,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,18.5,-150,115,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,18.5,150,-200,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,19.5,-120,-110,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,19.5,-275,200,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,20.5,105,-135,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,20.5,-210,155,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,21.5,130,-170,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,21.5,-165,125,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,22.5,160,-215,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,22.5,-135,105,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane (ORL),bovada,23.5,190,-260,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,23.5,-110,-120,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,24.5,110,-145,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,25.5,135,-180,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,26.5,165,-220,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker (ATL),bovada,27.5,200,-275,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze (ORL),bovada,7.5,-230,170,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels (ATL),bovada,8.5,-245,180,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze (ORL),bovada,8.5,-160,120,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr. (ORL),bovada,8.5,-230,170,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels (ATL),bovada,9.5,-170,130,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze (ORL),bovada,9.5,-115,-115,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,9.5,-280,205,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr. (ORL),bovada,9.5,-165,125,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu (ATL),bovada,18.5,190,-260,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs (ORL),bovada,19.5,190,-260,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort (ATL),bovada,15.5,200,-275,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva (ORL),bovada,10.5,-295,215,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr. (ORL),bovada,10.5,-125,-105,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr. (ORL),bovada,11.5,105,-135,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr. (ORL),bovada,12.5,140,-185,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr. (ORL),bovada,13.5,180,-245,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr. (ORL),bovada,8.5,-245,180,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr. (ORL),bovada,9.5,-170,130,2026-12-19T22:49:12.643834Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert,draftkings,12.5,-124,-103,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels,draftkings,10.5,-121,-105,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings,draftkings,12.5,-126,-101,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort,draftkings,12.5,-110,-116,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker,draftkings,23.5,-107,-119,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu,draftkings,15.5,-104,-123,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black,draftkings,14.5,-103,-124,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane,draftkings,19.5,-105,-122,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze,draftkings,9.5,100,-128,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs,draftkings,15.5,-114,-112,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva,draftkings,13.5,-110,-116,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr.,draftkings,10.5,-107,-119,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr.,draftkings,9.5,-129,101,2026-12-19T22:50:56.939813Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Corey Kispert,fanduel,12.5,-120,-106,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Dyson Daniels,fanduel,10.5,-120,-106,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kingston Flemings,fanduel,12.5,-128,100,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Luguentz Dort,fanduel,12.5,-113,-113,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Nickeil Alexander-Walker,fanduel,23.5,-113,-113,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Onyeka Okongwu,fanduel,14.5,-125,-102,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Anthony Black,fanduel,14.5,-102,-125,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Desmond Bane,fanduel,19.5,-118,-108,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Goga Bitadze,fanduel,8.5,-130,102,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Jalen Suggs,fanduel,15.5,-113,-113,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Tristan da Silva,fanduel,13.5,-113,-113,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Wendell Carter Jr.,fanduel,10.5,-102,-125,2026-12-19T22:50:47.179638Z
-988887,2026-12-20T00:00:00Z,Atlanta Hawks,Orlando Magic,Kevin Porter Jr.,fanduel,10.5,-115,-111,2026-12-19T22:50:47.179638Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin,betmgm,7.5,-110,-120,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg,betmgm,29.5,-115,-115,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford,betmgm,13.5,-115,-115,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro,betmgm,8.5,-135,100,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Joshua Giddey,betmgm,12.5,-130,-105,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis,betmgm,17.5,-115,-115,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell,betmgm,21.5,-105,-125,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama,betmgm,11.5,-115,-115,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher,betmgm,10.5,-115,-115,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall,betmgm,12.5,-115,-115,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton,betmgm,10.5,100,-135,2026-12-19T22:49:26.910860Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin,betrivers,7.5,100,-136,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg,betrivers,29.5,-117,-115,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford,betrivers,13.5,-105,-129,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro,betrivers,9.5,-106,-129,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey,betrivers,13.5,-107,-127,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis,betrivers,16.5,-129,-105,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall,betrivers,12.5,-118,-114,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton,betrivers,10.5,-125,-108,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell,betrivers,20.5,-121,-112,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama,betrivers,11.5,-118,-114,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher,betrivers,10.5,-118,-114,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones,betrivers,11.5,-106,-129,2026-12-19T22:48:47.738677Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro (CHI),bovada,10.5,125,-165,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,10.5,-260,190,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,10.5,-210,155,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher (DAL),bovada,10.5,-105,-125,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,11.5,-220,165,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,11.5,-185,140,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,11.5,-150,115,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher (DAL),bovada,11.5,125,-165,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,12.5,-165,125,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,12.5,-135,105,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,12.5,-115,-115,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher (DAL),bovada,12.5,165,-220,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,13.5,-125,-105,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,13.5,-105,-125,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,13.5,115,-150,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,14.5,105,-135,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,14.5,120,-160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,14.5,-250,185,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,14.5,150,-200,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,15.5,135,-180,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,15.5,155,-210,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,15.5,-190,145,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,16.5,170,-230,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,16.5,-150,115,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford (DAL),bovada,17.5,215,-295,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,17.5,-115,-115,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,17.5,-275,200,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,18.5,110,-145,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,18.5,-210,155,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,19.5,-165,125,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,20.5,-130,100,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,21.5,-105,-125,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,22.5,120,-160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,23.5,145,-190,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,24.5,175,-240,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,25.5,-260,190,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell (CHI),bovada,25.5,215,-295,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,26.5,-215,160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,27.5,-180,135,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,28.5,-145,110,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,29.5,-120,-110,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,30.5,100,-130,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,31.5,120,-160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,32.5,145,-190,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,33.5,170,-230,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin (DAL),bovada,5.5,-180,135,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin (DAL),bovada,6.5,-120,-110,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin (DAL),bovada,7.5,120,-160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro (CHI),bovada,7.5,-220,165,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin (DAL),bovada,8.5,165,-220,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro (CHI),bovada,8.5,-150,115,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher (DAL),bovada,8.5,-200,150,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro (CHI),bovada,9.5,-110,-120,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,9.5,-295,215,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher (DAL),bovada,9.5,-145,110,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,10.5,-200,150,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,11.5,-145,110,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,12.5,-110,-120,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,13.5,120,-160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,14.5,155,-210,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,15.5,200,-275,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton (CHI),bovada,8.5,-245,180,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton (CHI),bovada,9.5,-170,130,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg (DAL),bovada,34.5,200,-275,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,10.5,-150,115,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,11.5,-110,-120,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,12.5,120,-160,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,13.5,155,-210,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,8.5,-290,210,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,9.5,-200,150,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro (CHI),bovada,11.5,165,-220,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall (DAL),bovada,9.5,-280,205,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,19.5,135,-180,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton (CHI),bovada,10.5,-125,-105,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton (CHI),bovada,11.5,105,-135,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton (CHI),bovada,12.5,140,-185,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton (CHI),bovada,13.5,180,-245,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones (CHI),bovada,14.5,200,-275,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey (CHI),bovada,16.5,200,-275,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,20.5,170,-230,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis (CHI),bovada,21.5,210,-290,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher (DAL),bovada,7.5,-295,215,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama (DAL),bovada,15.5,190,-260,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin (DAL),bovada,4.5,-280,205,2026-12-19T22:49:12.819159Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin,draftkings,6.5,-117,-109,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg,draftkings,29.5,-116,-110,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford,draftkings,13.5,-125,-102,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro,draftkings,9.5,-108,-118,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey,draftkings,13.5,-103,-124,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis,draftkings,17.5,-113,-112,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell,draftkings,21.5,-103,-124,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama,draftkings,12.5,-106,-120,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher,draftkings,10.5,-102,-125,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall,draftkings,12.5,-110,-116,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nicolas Claxton,draftkings,10.5,-122,-105,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones,draftkings,11.5,-103,-124,2026-12-19T22:50:47.445092Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Josh Giddey,fanduel,12.5,-128,100,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Norman Powell,fanduel,20.5,-128,100,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Matas Buzelis,fanduel,16.5,-125,-102,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Isaac Okoro,fanduel,9.5,-102,-125,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Nic Claxton,fanduel,10.5,-102,-125,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Cooper Flagg,fanduel,29.5,-118,-108,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Daniel Gafford,fanduel,13.5,-120,-106,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Caleb Martin,fanduel,7.5,102,-130,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Santi Aldama,fanduel,11.5,-120,-106,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Zaccharie Risacher,fanduel,10.5,-125,-102,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Naji Marshall,fanduel,12.5,-115,-111,2026-12-19T22:50:47.872081Z
-994039,2026-12-20T01:00:00Z,Dallas Mavericks,Chicago Bulls,Tre Jones,fanduel,10.5,-128,100,2026-12-19T22:50:47.872081Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves,betmgm,28.5,-110,-120,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cameron Johnson,betmgm,11.5,-115,-115,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun,betmgm,11.5,-105,-125,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray,betmgm,24.5,-110,-120,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic,betmgm,25.5,-111,-118,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura,betmgm,11.5,-135,100,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan,betmgm,10.5,100,-135,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones,betmgm,8.5,-110,-120,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes,betmgm,17.5,-115,-115,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams,betmgm,8.5,-125,-105,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton,betmgm,14.5,-115,-115,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Matisse Thybulle,betmgm,6.5,-125,-105,2026-12-19T22:50:42.583623Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves,betrivers,27.5,-114,-118,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cameron Johnson,betrivers,11.5,-105,-129,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun,betrivers,11.5,-120,-113,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr.,betrivers,7.5,-117,-115,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia,betrivers,7.5,-125,-108,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray,betrivers,24.5,-112,-121,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokić,betrivers,26.5,-132,-103,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura,betrivers,11.5,-118,-114,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler,betrivers,12.5,102,-137,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan,betrivers,9.5,-136,100,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes,betrivers,17.5,-117,-115,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams,betrivers,8.5,-120,-113,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton,betrivers,13.5,-120,-113,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Matisse Thybulle,betrivers,6.5,-121,-112,2026-12-19T22:50:56.783208Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,10.5,-145,110,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,10.5,-150,115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr. (DEN),bovada,10.5,200,-275,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,10.5,-165,125,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,10.5,-210,155,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,11.5,-105,-125,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,11.5,-115,-115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,11.5,-120,-110,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,11.5,-150,115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,12.5,125,-165,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,12.5,115,-150,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,12.5,110,-145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,12.5,-115,-115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,13.5,165,-220,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,13.5,150,-200,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,13.5,145,-190,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,13.5,115,-150,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,14.5,210,-290,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,14.5,190,-260,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,14.5,185,-250,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,20.5,-260,190,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,21.5,-210,155,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,21.5,-240,175,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,22.5,-165,125,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,22.5,-190,145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,23.5,-135,105,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,23.5,-150,115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,24.5,-245,180,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,24.5,-110,-120,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,24.5,-125,-105,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,25.5,-200,150,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,25.5,110,-145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,25.5,100,-130,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,26.5,-160,120,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,26.5,135,-180,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,26.5,120,-160,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,27.5,-130,100,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,27.5,165,-220,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,27.5,145,-190,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,28.5,-110,-120,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,28.5,200,-275,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,28.5,170,-230,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,29.5,205,-280,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia (LAL),bovada,5.5,-260,190,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr. (DEN),bovada,6.5,-190,145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia (LAL),bovada,6.5,-170,130,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr. (DEN),bovada,7.5,-130,100,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia (LAL),bovada,7.5,-120,-110,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr. (DEN),bovada,8.5,110,-145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia (LAL),bovada,8.5,115,-150,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,9.5,-190,145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,9.5,-215,160,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr. (DEN),bovada,9.5,145,-190,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia (LAL),bovada,9.5,160,-215,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,9.5,-220,165,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,9.5,-295,215,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,14.5,150,-200,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,29.5,110,-145,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan (DEN),bovada,10.5,-110,-120,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan (DEN),bovada,11.5,120,-160,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan (DEN),bovada,12.5,160,-215,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan (DEN),bovada,13.5,210,-290,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan (DEN),bovada,8.5,-210,155,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan (DEN),bovada,9.5,-150,115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,30.5,130,-170,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr. (DEN),bovada,5.5,-295,215,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,8.5,-275,200,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,15.5,190,-260,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,31.5,155,-210,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,32.5,185,-250,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,11.5,-240,175,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,12.5,-170,130,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,13.5,-130,100,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,14.5,100,-130,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,15.5,130,-170,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,15.5,-200,150,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,16.5,160,-215,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,16.5,-150,115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,17.5,205,-280,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,17.5,-120,-110,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,18.5,105,-135,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,19.5,130,-170,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,20.5,165,-220,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,21.5,205,-280,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams (LAL),bovada,10.5,170,-230,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,14.5,-260,190,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams (LAL),bovada,6.5,-230,170,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams (LAL),bovada,7.5,-150,115,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams (LAL),bovada,8.5,-110,-120,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams (LAL),bovada,9.5,125,-165,2026-12-19T22:49:12.976892Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray,draftkings,24.5,-107,-119,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic,draftkings,25.5,-105,-121,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cameron Johnson,draftkings,11.5,-105,-121,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun,draftkings,11.5,-112,-114,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura,draftkings,11.5,-115,-111,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr.,draftkings,7.5,-128,100,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves,draftkings,28.5,-111,-115,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia,draftkings,7.5,-116,-109,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler,draftkings,12.5,-116,-110,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan,draftkings,9.5,-127,100,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton,draftkings,13.5,-121,-106,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes,draftkings,17.5,-116,-110,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams,draftkings,8.5,-109,-117,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Matisse Thybulle,draftkings,6.5,-102,-125,2026-12-19T22:50:57.256977Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray,fanduel,24.5,-111,-115,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic,fanduel,25.5,-118,-108,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson,fanduel,11.5,100,-128,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun,fanduel,11.5,-120,-106,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura,fanduel,11.5,-113,-113,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr.,fanduel,7.5,-128,100,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves,fanduel,28.5,102,-130,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler,fanduel,12.5,-104,-122,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake Laravia,fanduel,7.5,-115,-111,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,DeMar DeRozan,fanduel,9.5,-136,106,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton,fanduel,14.5,-104,-122,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes,fanduel,17.5,100,-128,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams,fanduel,8.5,-108,-118,2026-12-19T22:50:48.065458Z
-994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Matisse Thybulle,fanduel,6.5,-111,-115,2026-12-19T22:50:48.065458Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves (LAL),bovada,30.5,105,-135,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson (DEN),bovada,12.5,-110,-120,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun (DEN),bovada,8.5,-120,-110,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton (LAL),bovada,15.5,100,-130,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake LaRavia (LAL),bovada,9.5,-150,115,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray (DEN),bovada,31.5,-125,-105,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic (DEN),bovada,21.5,105,-135,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes (LAL),bovada,18.5,100,-130,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura (DEN),bovada,11.5,-125,-105,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler (LAL),bovada,12.5,105,-135,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams (LAL),bovada,12.5,-125,-105,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Sandro Mamukelashvili (LAL),bovada,6.5,-125,-105,2026-12-20T04:08:54.551285Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray,draftkings,32.5,-110,-120,2026-12-20T04:08:54.686709Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic,draftkings,20.5,-125,-105,2026-12-20T04:08:54.686709Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves,draftkings,28.5,100,-130,2026-12-20T04:08:54.686709Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler,draftkings,11.5,-105,-125,2026-12-20T04:08:54.686709Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes,draftkings,25.5,-115,-115,2026-12-20T04:06:54.213601Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jamal Murray,fanduel,31.5,-130,-102,2026-12-20T04:09:10.848321Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Nikola Jokic,fanduel,21.5,108,-144,2026-12-20T04:09:05.846708Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Cam Johnson,fanduel,14.5,124,-166,2026-12-20T04:09:10.848321Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Christian Braun,fanduel,8.5,128,-172,2026-12-20T04:09:11.856388Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Rui Hachimura,fanduel,10.5,-130,-102,2026-12-20T04:09:05.846708Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Derrick Jones Jr.,fanduel,8.5,144,-194,2026-12-20T04:09:11.856388Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Austin Reaves,fanduel,27.5,-132,100,2026-12-20T04:09:11.856388Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Walker Kessler,fanduel,11.5,126,-168,2026-12-20T04:09:10.848321Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Jake Laravia,fanduel,8.5,-112,-118,2026-12-20T04:09:11.856388Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Collin Sexton,fanduel,14.5,-102,-130,2026-12-20T04:09:13.802044Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Quentin Grimes,fanduel,24.5,104,-138,2026-12-20T04:09:05.846708Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Ziaire Williams,fanduel,12.5,-132,100,2026-12-20T04:09:10.848321Z
+994040,2026-12-20T02:00:00Z,Denver Nuggets,Los Angeles Lakers,Sandro Mamukelashvili,fanduel,6.5,162,-220,2026-12-20T04:08:19.888967Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,AJ Dybantsa,betrivers,18.5,-112,-121,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Alexandre Sarr,betrivers,10.5,-108,-125,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Anthony Davis,betrivers,22.5,-112,-121,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Danny Wolf,betrivers,8.5,-112,-122,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Day'Ron Sharpe,betrivers,9.5,-108,-127,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Egor Demin,betrivers,10.5,-117,-115,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Julius Randle,betrivers,23.5,-110,-122,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Kyshawn George,betrivers,15.5,-118,-114,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Mikel Brown Jr.,betrivers,17.5,-110,-122,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Noah Clowney,betrivers,7.5,-114,-118,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Trae Young,betrivers,17.5,-106,-129,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Trey Murphy III,betrivers,17.5,-109,-124,2026-12-20T04:06:57.088176Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Danny Wolf,draftkings,8.5,-102,-125,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Day'Ron Sharpe,draftkings,9.5,-132,103,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Egor Demin,draftkings,10.5,-112,-114,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Julius Randle,draftkings,22.5,-124,-103,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Mikel Brown Jr.,draftkings,16.5,-125,-102,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Noah Clowney,draftkings,7.5,-133,104,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Trey Murphy III,draftkings,16.5,-120,-106,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,AJ Dybantsa,draftkings,18.5,-117,-109,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Alexandre Sarr,draftkings,11.5,-101,-126,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Anthony Davis,draftkings,22.5,-116,-110,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Kyshawn George,draftkings,15.5,-105,-122,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Trae Young,draftkings,16.5,-123,-103,2026-12-20T04:08:49.831197Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,AJ Dybantsa,fanduel,18.5,-114,-114,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Alex Sarr,fanduel,11.5,102,-136,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Anthony Davis,fanduel,22.5,-128,-102,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Danny Wolf,fanduel,8.5,102,-136,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Day'Ron Sharpe,fanduel,9.5,-122,-108,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Egor Demin,fanduel,10.5,-110,-120,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Julius Randle,fanduel,23.5,-102,-130,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Kyshawn George,fanduel,15.5,-114,-118,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Mikel Brown Jr.,fanduel,17.5,102,-136,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Noah Clowney,fanduel,7.5,-122,-108,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Trae Young,fanduel,17.5,102,-136,2026-12-20T04:08:16.418595Z
+994048,2026-12-20T20:00:00Z,Brooklyn Nets,Washington Wizards,Trey Murphy III,fanduel,17.5,102,-136,2026-12-20T04:08:16.418595Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Alperen Sengun,betrivers,21.5,-110,-122,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Amen Thompson,betrivers,14.5,-130,-104,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Fred VanVleet,betrivers,9.5,-132,-103,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jabari Smith Jr.,betrivers,12.5,-132,-103,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Kevin Durant,betrivers,21.5,-130,-105,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Marcus Smart,betrivers,7.5,100,-136,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Reed Sheppard,betrivers,6.5,-130,-105,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Tari Eason,betrivers,8.5,-115,-117,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Allen Graves,betrivers,9.5,-110,-122,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Immanuel Quickley,betrivers,19.5,-118,-115,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jakob Poeltl,betrivers,11.5,-120,-113,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,RJ Barrett,betrivers,22.5,-124,-110,2026-12-20T04:06:57.172104Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Allen Graves,draftkings,9.5,101,-128,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Alperen Sengun,draftkings,21.5,-104,-122,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Amen Thompson,draftkings,15.5,-121,-105,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Fred VanVleet,draftkings,9.5,-127,-101,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Immanuel Quickley,draftkings,19.5,-118,-108,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jabari Smith Jr.,draftkings,13.5,-104,-123,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jakob Poeltl,draftkings,11.5,-133,104,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jamal Shead,draftkings,8.5,-118,-108,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Kevin Durant,draftkings,22.5,-105,-122,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Marcus Smart,draftkings,7.5,-110,-115,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,RJ Barrett,draftkings,22.5,-120,-106,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Reed Sheppard,draftkings,7.5,-104,-123,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Tari Eason,draftkings,9.5,101,-129,2026-12-20T04:08:49.951452Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Alperen Sengun,fanduel,21.5,-108,-122,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Amen Thompson,fanduel,15.5,-118,-112,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Fred VanVleet,fanduel,10.5,-102,-130,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jabari Smith,fanduel,13.5,-106,-125,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Kevin Durant,fanduel,22.5,-102,-130,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Marcus Smart,fanduel,7.5,-104,-128,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Reed Sheppard,fanduel,7.5,-112,-118,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Tari Eason,fanduel,8.5,-125,-106,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Immanuel Quickley,fanduel,19.5,-122,-108,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,RJ Barrett,fanduel,22.5,-102,-130,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Allen Graves,fanduel,9.5,-118,-112,2026-12-20T04:09:16.758583Z
+994049,2026-12-20T20:30:00Z,Toronto Raptors,Houston Rockets,Jakob Poeltl,fanduel,11.5,-120,-110,2026-12-20T04:09:16.758583Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Cam Spencer,draftkings,17.5,-111,-115,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Cedric Coward,draftkings,20.5,-114,-112,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Dejounte Murray,draftkings,14.5,-125,-102,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Devin Booker,draftkings,28.5,-115,-110,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Jaylen Wells,draftkings,10.5,-104,-122,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Jerami Grant,draftkings,10.5,-117,-109,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Khaman Maluach,draftkings,8.5,-121,-105,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Kris Murray,draftkings,5.5,-134,105,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Miles Bridges,draftkings,16.5,-107,-119,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Ryan Dunn,draftkings,5.5,-101,-127,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Zach Edey,draftkings,9.5,-126,-101,2026-12-20T04:08:50.057952Z
+994055,2026-12-20T21:00:00Z,Memphis Grizzlies,Phoenix Suns,Devin Booker,fanduel,28.5,-114,-114,2026-12-20T04:09:16.990007Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Andrew Wiggins,betrivers,6.5,-124,-109,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Bam Adebayo,betrivers,19.5,-115,-118,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Bobby Portis,betrivers,7.5,-115,-117,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Darius Acuff Jr.,betrivers,24.5,-118,-114,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Davion Mitchell,betrivers,13.5,-112,-122,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,De'Andre Hunter,betrivers,14.5,-114,-118,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Domantas Sabonis,betrivers,12.5,-130,-104,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Giannis Antetokounmpo,betrivers,27.5,-118,-114,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Klay Thompson,betrivers,14.5,-117,-117,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Pelle Larsson,betrivers,10.5,-118,-115,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Precious Achiuwa,betrivers,11.5,-109,-124,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Ryan Conwell,betrivers,9.5,-113,-120,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Zach LaVine,betrivers,16.5,-122,-112,2026-12-20T04:08:57.390852Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Andrew Wiggins,fanduel,6.5,-125,-106,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Bam Adebayo,fanduel,19.5,-136,102,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Bobby Portis,fanduel,7.5,-128,-104,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Darius Acuff Jr.,fanduel,24.5,-112,-118,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Davion Mitchell,fanduel,13.5,-122,-108,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,De'Andre Hunter,fanduel,14.5,-120,-110,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Domantas Sabonis,fanduel,13.5,100,-132,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Giannis Antetokounmpo,fanduel,27.5,-108,-122,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Klay Thompson,fanduel,14.5,-112,-118,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Pelle Larsson,fanduel,10.5,-130,-102,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Precious Achiuwa,fanduel,11.5,-102,-130,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Ryan Conwell,fanduel,9.5,-118,-112,2026-12-20T04:09:16.579938Z
+991644,2026-12-20T23:00:00Z,Miami Heat,Sacramento Kings,Zach LaVine,fanduel,16.5,-112,-118,2026-12-20T04:09:16.579938Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Ace Bailey,betrivers,12.5,-120,-113,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Donovan Mitchell,betrivers,25.5,-125,-109,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Evan Mobley,betrivers,15.5,-115,-118,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,James Harden,betrivers,18.5,-109,-124,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Jaren Jackson Jr.,betrivers,12.5,-105,-129,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Jarrett Allen,betrivers,11.5,-129,-106,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Keyonte George,betrivers,19.5,-114,-118,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Lauri Markkanen,betrivers,17.5,-121,-112,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Meleek Thomas,betrivers,8.5,-115,-117,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Peyton Watson,betrivers,9.5,-106,-129,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Sam Merrill,betrivers,8.5,-120,-113,2026-12-20T04:08:57.460927Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Donovan Mitchell,fanduel,25.5,-102,-130,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Evan Mobley,fanduel,15.5,-130,-102,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,James Harden,fanduel,18.5,102,-136,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Jarrett Allen,fanduel,11.5,-122,-108,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Sam Merrill,fanduel,8.5,-120,-110,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Peyton Watson,fanduel,9.5,-112,-118,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Meleek Thomas,fanduel,8.5,102,-136,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Keyonte George,fanduel,19.5,-102,-130,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Lauri Markkanen,fanduel,17.5,-125,-106,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Ace Bailey,fanduel,12.5,-118,-112,2026-12-20T04:09:16.411204Z
+991645,2026-12-20T23:00:00Z,Cleveland Cavaliers,Utah Jazz,Jaren Jackson Jr.,fanduel,11.5,-130,-102,2026-12-20T04:09:16.411204Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Carter Bryant,betrivers,5.5,-122,-110,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Derik Queen,betrivers,9.5,-117,-115,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Devin Vassell,betrivers,11.5,-114,-118,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Dylan Harper,betrivers,18.5,-122,-110,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Herbert Jones,betrivers,5.5,100,-136,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Jalen Green,betrivers,14.5,-115,-117,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Jeremiah Fears,betrivers,12.5,-106,-129,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Julian Champagnie,betrivers,10.5,-129,-106,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Michael Porter Jr.,betrivers,17.5,-108,-125,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Stephon Castle,betrivers,17.5,-105,-129,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Victor Wembanyama,betrivers,31.5,-112,-121,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Yves Missi,betrivers,4.5,-124,-109,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Zion Williamson,betrivers,20.5,-115,-117,2026-12-20T04:08:57.537754Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Carter Bryant,fanduel,5.5,-130,-102,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Derik Queen,fanduel,9.5,-128,-104,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Devin Vassell,fanduel,11.5,-118,-112,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Dylan Harper,fanduel,18.5,-132,100,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Herbert Jones,fanduel,5.5,104,-138,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Jalen Green,fanduel,14.5,-112,-118,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Jeremiah Fears,fanduel,12.5,-120,-110,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Julian Champagnie,fanduel,10.5,-132,100,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Michael Porter Jr.,fanduel,17.5,-102,-130,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Stephon Castle,fanduel,17.5,102,-136,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Victor Wembanyama,fanduel,31.5,-108,-122,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Yves Missi,fanduel,4.5,-106,-125,2026-12-20T04:08:16.774330Z
+991646,2026-12-21T00:00:00Z,New Orleans Pelicans,San Antonio Spurs,Zion Williamson,fanduel,20.5,-112,-118,2026-12-20T04:08:16.774330Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Aaron Nesmith,betrivers,14.5,-115,-117,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Andrew Nembhard,betrivers,12.5,-114,-118,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Brandon Ingram,betrivers,20.5,-108,-125,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Brook Lopez,betrivers,10.5,-127,-107,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Darius Garland,betrivers,20.5,-110,-122,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Ivica Zubac,betrivers,14.5,-106,-129,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Kelly Oubre Jr.,betrivers,13.5,-109,-124,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Kobe Sanders,betrivers,11.5,-105,-129,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Max Strus,betrivers,10.5,-117,-115,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Obi Toppin,betrivers,10.5,-112,-121,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Pascal Siakam,betrivers,22.5,-109,-124,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,T.J. McConnell,betrivers,7.5,-108,-125,2026-12-20T04:08:57.625234Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Brandon Ingram,fanduel,20.5,104,-138,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Darius Garland,fanduel,20.5,-108,-122,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Pascal Siakam,fanduel,22.5,-114,-118,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Andrew Nembhard,fanduel,12.5,-130,-102,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Ivica Zubac,fanduel,14.5,-104,-128,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Aaron Nesmith,fanduel,14.5,-106,-125,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Kelly Oubre Jr.,fanduel,13.5,-102,-130,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Brook Lopez,fanduel,11.5,100,-132,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Kobe Sanders,fanduel,11.5,-102,-130,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Max Strus,fanduel,10.5,-114,-114,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,Obi Toppin,fanduel,10.5,-112,-118,2026-12-20T04:09:16.685619Z
+994087,2026-12-21T03:00:00Z,Los Angeles Clippers,Indiana Pacers,T.J. McConnell,fanduel,7.5,-118,-112,2026-12-20T04:09:16.685619Z
