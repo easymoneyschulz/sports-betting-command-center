@@ -1,66 +1,7 @@
 {
-  "generated_at_utc": "2026-12-24T19:44:17.548501+00:00",
+  "generated_at_utc": "2026-12-27T18:46:28.724336+00:00",
   "strategy": "V3 five-leg TD long shot",
-  "status": "PAPER_PICK",
-  "reason": "Research candidate within target odds; not a recommended wager",
-  "legs": [
-    {
-      "player_name": "B.Corum",
-      "player_id": "00-0039738",
-      "game_id": "2026_16_LA_SEA",
-      "team": "LA",
-      "opponent": "SEA",
-      "td_probability": 0.6748,
-      "american_odds": 130,
-      "sportsbook": "draftkings",
-      "edge": 0.24
-    },
-    {
-      "player_name": "C.Hubbard",
-      "player_id": "00-0036555",
-      "game_id": "2026_16_CAR_PIT",
-      "team": "CAR",
-      "opponent": "PIT",
-      "td_probability": 0.8369,
-      "american_odds": -175,
-      "sportsbook": "draftkings",
-      "edge": 0.2005
-    },
-    {
-      "player_name": "J.Gibbs",
-      "player_id": "00-0039139",
-      "game_id": "2026_16_NYG_DET",
-      "team": "DET",
-      "opponent": "NYG",
-      "td_probability": 0.8901,
-      "american_odds": -320,
-      "sportsbook": "draftkings",
-      "edge": 0.1282
-    },
-    {
-      "player_name": "D.London",
-      "player_id": "00-0037238",
-      "game_id": "2026_16_TB_ATL",
-      "team": "ATL",
-      "opponent": "TB",
-      "td_probability": 0.4772,
-      "american_odds": 180,
-      "sportsbook": "draftkings",
-      "edge": 0.1201
-    },
-    {
-      "player_name": "J.Taylor",
-      "player_id": "00-0036223",
-      "game_id": "2026_16_CIN_IND",
-      "team": "IND",
-      "opponent": "CIN",
-      "td_probability": 0.608,
-      "american_odds": -155,
-      "sportsbook": "draftkings",
-      "edge": 0.0002
-    }
-  ],
-  "combined_american_odds": 2085,
-  "estimated_hit_probability_independence": 0.14586,
-  "estimated_profit_on_20": 417.04
+  "status": "NO_PLAY",
+  "reason": "Fewer than five eligible players from distinct games at one sportsbook",
+  "legs": []
 }
