@@ -1,349 +1,592 @@
 event_id,commence_time,home_team,away_team,player_name,sportsbook,market_line,over_price,under_price,odds_timestamp_utc
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Maxime Raynaud (SAC),bovada,8.5,-130,100,2027-01-01T01:13:44.662162Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Egor Demin (BKN),bovada,11.5,-130,100,2027-01-01T01:13:44.662162Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Danny Wolf,draftkings,15.5,200,-270,2027-01-01T01:14:03.196224Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Day'Ron Sharpe,draftkings,7.5,260,-360,2027-01-01T01:16:02.275583Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Julius Randle,draftkings,19.5,145,-188,2027-01-01T01:16:02.275583Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Mikel Brown Jr.,draftkings,17.5,130,-166,2027-01-01T01:14:03.196224Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Trey Murphy III,draftkings,23.5,180,-238,2027-01-01T01:15:32.115142Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Danny Wolf,fanduel,12.5,148,-200,2027-01-01T01:13:02.218570Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Mikel Brown Jr.,fanduel,18.5,-114,-114,2027-01-01T01:13:02.218570Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Trey Murphy III,fanduel,21.5,-102,-130,2027-01-01T01:13:02.218570Z
-1044683,2026-12-31T23:00:00Z,Sacramento Kings,Brooklyn Nets,Zach LaVine,fanduel,30.5,-154,116,2027-01-01T01:12:32.047790Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake Laravia,betmgm,12.5,-125,-105,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green,betmgm,18.5,-110,-120,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears,betmgm,16.5,-125,-110,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic,betmgm,32.5,-111,-120,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle,betmgm,4.5,-150,110,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves,betmgm,21.5,-115,-115,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes,betmgm,10.5,-120,-110,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams,betmgm,6.5,-105,-125,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey,betmgm,14.5,-115,-115,2027-01-01T01:12:14.972777Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Trendon Watford,betmgm,7.5,-135,100,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Derik Queen,betmgm,14.5,-125,-105,2027-01-01T01:15:14.932917Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,10.5,-135,105,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,11.5,100,-130,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,12.5,130,-170,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,13.5,170,-230,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,14.5,-230,170,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,14.5,-290,210,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,14.5,210,-290,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,15.5,-170,130,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,15.5,-220,165,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,16.5,-130,100,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,16.5,-170,130,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,17.5,-105,-125,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,17.5,-130,100,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves (LAL),bovada,20.5,-245,180,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves (LAL),bovada,21.5,-190,145,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves (LAL),bovada,22.5,-150,115,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves (LAL),bovada,24.5,100,-130,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves (LAL),bovada,25.5,120,-160,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves (LAL),bovada,26.5,145,-190,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic (LAL),bovada,30.5,-215,160,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic (LAL),bovada,31.5,-180,135,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic (LAL),bovada,32.5,-150,115,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic (LAL),bovada,34.5,-105,-125,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic (LAL),bovada,35.5,115,-150,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake LaRavia (LAL),bovada,4.5,-280,205,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle (LAL),bovada,4.5,-150,115,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams (LAL),bovada,4.5,-245,180,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake LaRavia (LAL),bovada,5.5,-180,135,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle (LAL),bovada,5.5,100,-130,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams (LAL),bovada,5.5,-160,120,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake LaRavia (LAL),bovada,6.5,-120,-110,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle (LAL),bovada,6.5,145,-190,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams (LAL),bovada,6.5,-105,-125,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake LaRavia (LAL),bovada,7.5,120,-160,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle (LAL),bovada,7.5,205,-280,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams (LAL),bovada,7.5,135,-180,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,9.5,-185,140,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle (LAL),bovada,3.5,-260,190,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,18.5,120,-160,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic (LAL),bovada,36.5,135,-180,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,18.5,-105,-125,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes (LAL),bovada,8.5,-260,190,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,19.5,150,-200,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,19.5,120,-160,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green (NOP),bovada,20.5,185,-250,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears (NOP),bovada,20.5,150,-200,2027-01-01T01:15:12.439740Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams (LAL),bovada,8.5,190,-260,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,11.5,-275,200,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,12.5,-200,150,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,13.5,-150,115,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,14.5,-115,-115,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,15.5,110,-145,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,16.5,140,-185,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey (NOP),bovada,17.5,180,-245,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Bryce McGowens (NOP),bovada,9.5,-110,-120,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake LaRavia (LAL),bovada,11.5,110,-145,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Trendon Watford (NOP),bovada,7.5,-120,-110,2027-01-01T01:14:02.803661Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green,draftkings,17.5,-125,-105,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears,draftkings,16.5,-120,-110,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves,draftkings,21.5,-110,-120,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake LaRavia,draftkings,12.5,-120,-110,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic,draftkings,32.5,-105,-125,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle,draftkings,4.5,-120,-110,2027-01-01T01:15:23.100697Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes,draftkings,10.5,-125,-105,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams,draftkings,6.5,100,-130,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey,draftkings,14.5,-115,-115,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Bryce McGowens,draftkings,8.5,-110,-120,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Derik Queen,draftkings,14.5,-115,-115,2027-01-01T01:15:32.434199Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Trendon Watford,draftkings,7.5,-125,-105,2027-01-01T01:15:23.100697Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Austin Reaves,fanduel,21.5,-104,-128,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jake Laravia,fanduel,12.5,-128,-104,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jalen Green,fanduel,18.5,-110,-120,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Jeremiah Fears,fanduel,16.5,-104,-128,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Luka Doncic,fanduel,31.5,-128,-104,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Matisse Thybulle,fanduel,4.5,-118,-112,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Quentin Grimes,fanduel,10.5,-128,-104,2027-01-01T01:15:22.898350Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Ziaire Williams,fanduel,6.5,100,-132,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Saddiq Bey,fanduel,14.5,-138,104,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Bryce McGowens,fanduel,9.5,-102,-130,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Trendon Watford,fanduel,7.5,-114,-114,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Derik Queen,fanduel,15.5,110,-146,2027-01-01T01:15:16.907299Z
-1043959,2027-01-01T01:00:00Z,New Orleans Pelicans,Los Angeles Lakers,Sandro Mamukelashvili,fanduel,9.5,-106,-125,2027-01-01T01:15:16.907299Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso,betmgm,8.5,-135,100,2027-01-01T01:13:28.995713Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo,betmgm,19.5,-115,-115,2027-01-01T01:14:46.833241Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell,betmgm,12.5,-120,-110,2027-01-01T01:14:46.833241Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo,betmgm,26.5,-105,-125,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein,betmgm,8.5,-135,100,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain,betmgm,15.5,-130,-105,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams,betmgm,7.5,-135,100,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson,betmgm,14.5,-115,-115,2027-01-01T01:14:46.833241Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson,betmgm,8.5,-105,-125,2027-01-01T01:13:17.265659Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander,betmgm,32.5,-130,100,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara,betmgm,14.5,100,-135,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins,betmgm,5.5,100,-135,2027-01-01T01:13:17.265659Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz,betmgm,8.5,-105,-125,2027-01-01T01:14:16.675749Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell,betmgm,5.5,-120,-110,2027-01-01T01:13:17.265659Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,10.5,-230,170,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,10.5,-210,155,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson (MIA),bovada,10.5,175,-240,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,11.5,-165,125,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,11.5,-150,115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson (MIA),bovada,11.5,205,-280,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,12.5,-125,-105,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,12.5,-115,-115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,13.5,105,-135,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,13.5,115,-150,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,14.5,135,-180,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,14.5,150,-200,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,15.5,-200,150,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,15.5,170,-230,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,15.5,190,-260,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,16.5,-150,115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,17.5,-120,-110,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,18.5,105,-135,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,19.5,130,-170,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,20.5,165,-220,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo (MIA),bovada,22.5,-190,145,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo (MIA),bovada,23.5,-150,115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo (MIA),bovada,24.5,-125,-105,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo (MIA),bovada,26.5,120,-160,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo (MIA),bovada,27.5,145,-190,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson (MIA),bovada,7.5,-145,110,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson (MIA),bovada,8.5,-105,-125,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson (MIA),bovada,9.5,130,-170,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,10.5,-295,215,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz (OKC),bovada,10.5,170,-230,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein (OKC),bovada,10.5,120,-160,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams (OKC),bovada,10.5,205,-280,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,11.5,-215,160,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso (OKC),bovada,11.5,130,-170,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein (OKC),bovada,11.5,155,-210,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,12.5,-160,120,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso (OKC),bovada,12.5,175,-240,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein (OKC),bovada,12.5,205,-280,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,13.5,-120,-110,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,14.5,110,-145,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,14.5,-250,185,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,15.5,140,-185,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,15.5,-190,145,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara (OKC),bovada,16.5,175,-240,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,16.5,-150,115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,17.5,-115,-115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,18.5,110,-145,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,19.5,135,-180,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain (OKC),bovada,20.5,170,-230,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander (OKC),bovada,28.5,-200,150,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander (OKC),bovada,29.5,-165,125,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander (OKC),bovada,30.5,-135,105,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander (OKC),bovada,31.5,-115,-115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander (OKC),bovada,32.5,105,-135,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander (OKC),bovada,34.5,145,-190,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz (OKC),bovada,6.5,-230,170,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz (OKC),bovada,7.5,-150,115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein (OKC),bovada,7.5,-230,170,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams (OKC),bovada,7.5,-125,-105,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso (OKC),bovada,8.5,-190,145,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz (OKC),bovada,8.5,-110,-120,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein (OKC),bovada,8.5,-160,120,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams (OKC),bovada,8.5,110,-145,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso (OKC),bovada,9.5,-135,105,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz (OKC),bovada,9.5,125,-165,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein (OKC),bovada,9.5,-115,-115,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams (OKC),bovada,9.5,150,-200,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins (MIA),bovada,5.5,-120,-110,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell (MIA),bovada,5.5,-160,120,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins (MIA),bovada,6.5,120,-160,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell (MIA),bovada,6.5,-105,-125,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins (MIA),bovada,7.5,170,-230,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell (MIA),bovada,7.5,135,-180,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell (MIA),bovada,8.5,190,-260,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins (MIA),bovada,4.5,-185,140,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams (OKC),bovada,6.5,-180,135,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell (MIA),bovada,4.5,-245,180,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso (OKC),bovada,7.5,-280,205,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo (MIA),bovada,21.5,-240,175,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson (MIA),bovada,9.5,-295,215,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo (MIA),bovada,14.5,-260,190,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell (MIA),bovada,16.5,210,-290,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams (OKC),bovada,5.5,-280,205,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson (MIA),bovada,6.5,-215,160,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Myron Gardner (MIA),bovada,4.5,100,-130,2027-01-01T01:14:45.842179Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo,draftkings,18.5,-130,100,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell,draftkings,12.5,-120,-110,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo,draftkings,24.5,-115,-115,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson,draftkings,16.5,-125,-105,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson,draftkings,8.5,105,-135,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara,draftkings,14.5,-115,-115,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso,draftkings,8.5,-130,100,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz,draftkings,8.5,-110,-120,2027-01-01T01:15:23.684421Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein,draftkings,8.5,-130,100,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain,draftkings,15.5,-105,-125,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams,draftkings,7.5,-125,-105,2027-01-01T01:15:23.684421Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander,draftkings,34.5,-125,-105,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins,draftkings,5.5,-110,-120,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell,draftkings,6.5,100,-130,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Myron Gardner,draftkings,4.5,-135,105,2027-01-01T01:15:33.494507Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Shai Gilgeous-Alexander,fanduel,34.5,-125,-106,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Giannis Antetokounmpo,fanduel,25.5,-108,-122,2027-01-01T01:16:03.401196Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bam Adebayo,fanduel,19.5,102,-136,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Jared McCain,fanduel,16.5,-104,-128,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Klay Thompson,fanduel,17.5,-110,-120,2027-01-01T01:15:59.400670Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Davion Mitchell,fanduel,12.5,-122,-108,2027-01-01T01:16:02.907646Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Pelle Larsson,fanduel,8.5,-104,-128,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Isaiah Hartenstein,fanduel,8.5,102,-136,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Alex Caruso,fanduel,8.5,-122,-110,2027-01-01T01:15:41.413461Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Kenrich Williams,fanduel,7.5,-120,-110,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Aday Mara,fanduel,13.5,-112,-118,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Bennett Stirtz,fanduel,8.5,-118,-112,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Andrew Wiggins,fanduel,5.5,-114,-114,2027-01-01T01:15:41.413461Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Ryan Conwell,fanduel,6.5,108,-144,2027-01-01T01:15:40.075483Z
-1044675,2027-01-01T01:00:00Z,Oklahoma City Thunder,Miami Heat,Myron Gardner,fanduel,4.5,-102,-128,2027-01-01T01:16:02.470505Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart,betmgm,10.5,100,-135,2027-01-01T01:14:47.741863Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns,betmgm,20.5,-120,-110,2027-01-01T01:14:47.741863Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson,betmgm,26.5,-110,-120,2027-01-01T01:14:47.741863Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges,betmgm,15.5,-115,-115,2027-01-01T01:14:47.741863Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado,betmgm,7.5,-135,100,2027-01-01T01:14:47.741863Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker,betrivers,28.5,-108,-125,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson,betrivers,26.5,-103,-132,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart,betrivers,10.5,-110,-122,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns,betrivers,19.5,-127,-107,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges,betrivers,13.5,-127,-108,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges,betrivers,16.5,-121,-112,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado,betrivers,7.5,-129,-105,2027-01-01T01:15:25.143588Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie (PHX),bovada,10.5,-180,135,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray (PHX),bovada,10.5,-165,125,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart (NYK),bovada,10.5,115,-150,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie (PHX),bovada,11.5,-130,100,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray (PHX),bovada,11.5,-120,-110,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie (PHX),bovada,12.5,100,-130,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray (PHX),bovada,12.5,110,-145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,12.5,-230,170,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie (PHX),bovada,13.5,130,-170,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray (PHX),bovada,13.5,145,-190,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,13.5,-170,130,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray (PHX),bovada,14.5,185,-250,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,14.5,-130,100,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,14.5,-230,170,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,15.5,100,-130,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,15.5,-170,130,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,16.5,125,-165,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,16.5,-130,100,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,17.5,-230,170,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,17.5,160,-215,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,17.5,-105,-125,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,18.5,-180,135,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,18.5,120,-160,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,19.5,-145,110,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,19.5,150,-200,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,20.5,-115,-115,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,21.5,110,-145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,22.5,-250,185,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,22.5,135,-180,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,23.5,-200,150,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,24.5,-165,125,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,25.5,-230,170,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,25.5,-135,105,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,26.5,-185,140,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,26.5,-110,-120,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,27.5,-150,115,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,27.5,110,-145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,28.5,-125,-105,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson (NYK),bovada,28.5,135,-180,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,29.5,-105,-125,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn (PHX),bovada,3.5,-275,200,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,30.5,115,-150,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn (PHX),bovada,4.5,-160,120,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn (PHX),bovada,5.5,-105,-125,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn (PHX),bovada,6.5,140,-185,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart (NYK),bovada,7.5,-240,175,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn (PHX),bovada,7.5,200,-275,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart (NYK),bovada,8.5,-165,125,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie (PHX),bovada,9.5,-250,185,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray (PHX),bovada,9.5,-220,165,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart (NYK),bovada,9.5,-120,-110,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges (NYK),bovada,18.5,200,-275,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns (NYK),bovada,23.5,165,-220,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach (PHX),bovada,5.5,-295,215,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach (PHX),bovada,6.5,-190,145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach (PHX),bovada,7.5,-130,100,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach (PHX),bovada,8.5,110,-145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach (PHX),bovada,9.5,145,-190,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker (PHX),bovada,31.5,135,-180,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart (NYK),bovada,11.5,150,-200,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart (NYK),bovada,12.5,200,-275,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie (PHX),bovada,14.5,170,-230,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges (PHX),bovada,20.5,185,-250,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado (NYK),bovada,10.5,200,-275,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach (PHX),bovada,10.5,200,-275,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado (NYK),bovada,5.5,-295,215,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado (NYK),bovada,6.5,-190,145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado (NYK),bovada,7.5,-130,100,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado (NYK),bovada,8.5,110,-145,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado (NYK),bovada,9.5,145,-190,2027-01-01T01:15:13.080561Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie,draftkings,12.5,-111,-115,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Dejounte Murray,draftkings,11.5,-115,-111,2027-01-01T01:04:50.460027Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker,draftkings,28.5,-104,-123,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach,draftkings,7.5,-116,-110,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges,draftkings,16.5,-115,-110,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn,draftkings,5.5,108,-138,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson,draftkings,26.5,-108,-118,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart,draftkings,9.5,-120,-106,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns,draftkings,20.5,-113,-112,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges,draftkings,14.5,-125,-102,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado,draftkings,7.5,-129,101,2027-01-01T01:15:18.566610Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jalen Brunson,fanduel,25.5,-115,-111,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Devin Booker,fanduel,28.5,-106,-120,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Karl-Anthony Towns,fanduel,19.5,-128,100,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Miles Bridges,fanduel,16.5,-122,-104,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Mikal Bridges,fanduel,14.5,-128,100,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Josh Hart,fanduel,9.5,-115,-111,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Khaman Maluach,fanduel,7.5,100,-128,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Ryan Dunn,fanduel,5.5,-113,-113,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Collin Gillespie,fanduel,12.5,100,-128,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Jose Alvarado,fanduel,7.5,-125,-102,2027-01-01T01:15:29.462047Z
-1044668,2027-01-01T02:00:00Z,Phoenix Suns,New York Knicks,Luke Kennard,fanduel,5.5,-128,100,2027-01-01T01:15:29.462047Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant,fanduel,21.5,-104,-125,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun,fanduel,22.5,-114,-114,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson,fanduel,15.5,-118,-112,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith,fanduel,13.5,-118,-112,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet,fanduel,10.5,-118,-112,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama,fanduel,15.5,100,-132,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr.,fanduel,12.5,-132,100,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall,fanduel,15.5,-122,-108,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher,fanduel,13.5,-120,-110,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie,fanduel,12.5,104,-138,2027-01-01T01:14:18.433341Z
-1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason,fanduel,8.5,-118,-112,2027-01-01T01:14:18.433341Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa,betrivers,18.5,-115,-118,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alexandre Sarr,betrivers,12.5,-129,-105,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly,betrivers,7.5,-113,-120,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington,betrivers,5.5,-134,-103,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell,betrivers,11.5,-105,-130,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper,betrivers,19.5,-117,-115,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie,betrivers,9.5,-125,-108,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle,betrivers,17.5,-113,-120,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young,betrivers,18.5,-120,-113,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson,betrivers,11.5,-109,-124,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama,betrivers,29.5,-118,-114,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley,betrivers,9.5,-125,-108,2027-01-01T09:26:26.009404Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr (WAS),bovada,10.5,-230,170,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell (SAS),bovada,10.5,-130,100,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie (SAS),bovada,10.5,105,-135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson (WAS),bovada,10.5,-180,135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley (WAS),bovada,10.5,110,-145,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr (WAS),bovada,11.5,-165,125,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell (SAS),bovada,11.5,105,-135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie (SAS),bovada,11.5,140,-185,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson (WAS),bovada,11.5,-130,100,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley (WAS),bovada,11.5,145,-190,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr (WAS),bovada,12.5,-125,-105,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell (SAS),bovada,12.5,135,-180,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie (SAS),bovada,12.5,180,-245,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson (WAS),bovada,12.5,100,-130,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley (WAS),bovada,12.5,190,-260,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr (WAS),bovada,13.5,105,-135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell (SAS),bovada,13.5,175,-240,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson (WAS),bovada,13.5,130,-170,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr (WAS),bovada,14.5,135,-180,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,14.5,-230,170,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,14.5,-275,200,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson (WAS),bovada,14.5,170,-230,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,15.5,-210,155,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr (WAS),bovada,15.5,170,-230,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,15.5,-170,130,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,15.5,-210,155,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,16.5,-160,120,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,16.5,-230,170,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,16.5,-130,100,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,16.5,-160,120,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,17.5,-125,-105,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,17.5,-180,135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,17.5,-105,-125,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,17.5,-125,-105,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,18.5,100,-130,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,18.5,-135,105,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,18.5,120,-160,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,18.5,100,-130,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,19.5,125,-165,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,19.5,-110,-120,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,19.5,150,-200,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,19.5,125,-165,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,20.5,155,-210,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,20.5,115,-150,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle (SAS),bovada,20.5,185,-250,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young (WAS),bovada,20.5,155,-210,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,21.5,140,-185,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper (SAS),bovada,22.5,170,-230,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,26.5,-210,155,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,27.5,-170,130,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,28.5,-135,105,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,29.5,-115,-115,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,30.5,105,-135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,31.5,125,-165,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama (SAS),bovada,32.5,150,-200,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington (WAS),bovada,4.5,-220,165,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly (WAS),bovada,5.5,-250,185,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington (WAS),bovada,5.5,-145,110,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly (WAS),bovada,6.5,-165,125,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington (WAS),bovada,6.5,105,-135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly (WAS),bovada,7.5,-115,-115,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington (WAS),bovada,7.5,150,-200,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie (SAS),bovada,7.5,-260,190,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley (WAS),bovada,7.5,-250,185,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly (WAS),bovada,8.5,120,-160,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington (WAS),bovada,8.5,205,-280,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell (SAS),bovada,8.5,-260,190,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie (SAS),bovada,8.5,-185,140,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley (WAS),bovada,8.5,-170,130,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly (WAS),bovada,9.5,165,-220,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell (SAS),bovada,9.5,-180,135,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie (SAS),bovada,9.5,-130,100,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson (WAS),bovada,9.5,-250,185,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley (WAS),bovada,9.5,-125,-105,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa (WAS),bovada,14.5,-275,200,2027-01-01T09:26:27.368365Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa,draftkings,17.5,-124,-103,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alexandre Sarr,draftkings,12.5,-121,-106,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly,draftkings,7.5,-114,-112,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Carlton Carrington,draftkings,5.5,-136,107,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young,draftkings,17.5,-124,-103,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson,draftkings,12.5,100,-128,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley,draftkings,9.5,-123,-104,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell,draftkings,10.5,-129,101,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper,draftkings,19.5,-112,-114,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie,draftkings,9.5,-127,-101,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle,draftkings,17.5,-105,-122,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama,draftkings,29.5,-114,-112,2027-01-01T09:27:19.573139Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Victor Wembanyama,fanduel,29.5,-114,-114,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Dylan Harper,fanduel,19.5,-114,-114,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Trae Young,fanduel,18.5,-102,-130,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Stephon Castle,fanduel,17.5,-112,-118,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,AJ Dybantsa,fanduel,18.5,-108,-122,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Alex Sarr,fanduel,13.5,102,-136,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Devin Vassell,fanduel,11.5,-102,-130,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Julian Champagnie,fanduel,9.5,-136,102,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bilal Coulibaly,fanduel,7.5,-122,-108,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Tre Johnson,fanduel,11.5,-114,-114,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Will Riley,fanduel,9.5,-132,100,2027-01-01T09:27:30.722414Z
+1054279,2027-01-01T22:00:00Z,Washington Wizards,San Antonio Spurs,Bub Carrington,fanduel,6.5,102,-136,2027-01-01T09:27:30.722414Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black,betrivers,12.5,-109,-124,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson,betrivers,10.5,-125,-108,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins,betrivers,13.5,-122,-112,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane,betrivers,18.5,-109,-124,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson,betrivers,13.5,-103,-132,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe,betrivers,15.5,-110,-122,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren,betrivers,11.5,-115,-117,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs,betrivers,13.5,-122,-110,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter,betrivers,8.5,-129,-106,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr.,betrivers,11.5,-114,-118,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic,betrivers,8.5,-114,-118,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed,betrivers,9.5,-117,-115,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva,betrivers,12.5,-120,-113,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr.,betrivers,9.5,-136,100,2027-01-01T09:26:26.095287Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson (DET),bovada,10.5,-130,100,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,10.5,-240,175,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren (DET),bovada,10.5,-170,130,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter (DET),bovada,10.5,150,-200,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed (DET),bovada,10.5,125,-165,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson (DET),bovada,11.5,105,-135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,11.5,-190,145,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,11.5,-180,135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren (DET),bovada,11.5,-125,-105,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter (DET),bovada,11.5,200,-275,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed (DET),bovada,11.5,165,-220,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson (DET),bovada,12.5,135,-180,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,12.5,-145,110,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,12.5,-130,100,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,12.5,-240,175,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren (DET),bovada,12.5,105,-135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson (DET),bovada,13.5,175,-240,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,13.5,-110,-120,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,13.5,100,-130,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,13.5,-180,135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren (DET),bovada,13.5,135,-180,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,14.5,120,-160,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,14.5,130,-170,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,14.5,-135,105,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren (DET),bovada,14.5,175,-240,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,15.5,150,-200,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,15.5,-230,170,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,15.5,165,-220,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,15.5,-105,-125,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,16.5,190,-260,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,16.5,-180,135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson (DET),bovada,16.5,210,-290,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,16.5,120,-160,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,17.5,-135,105,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,17.5,150,-200,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,18.5,-110,-120,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe (DET),bovada,18.5,190,-260,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,19.5,115,-150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,20.5,140,-185,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane (ORL),bovada,21.5,175,-240,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter (DET),bovada,6.5,-260,190,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter (DET),bovada,7.5,-180,135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed (DET),bovada,7.5,-220,165,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson (DET),bovada,8.5,-260,190,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter (DET),bovada,8.5,-125,-105,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed (DET),bovada,8.5,-150,115,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson (DET),bovada,9.5,-180,135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren (DET),bovada,9.5,-240,175,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter (DET),bovada,9.5,110,-145,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed (DET),bovada,9.5,-110,-120,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins (DET),bovada,10.5,-275,200,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,10.5,-210,155,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,10.5,-280,205,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,10.5,-150,115,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic (ORL),bovada,10.5,150,-200,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,10.5,-200,150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr. (ORL),bovada,10.5,-105,-125,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,11.5,-150,115,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,11.5,-200,150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,11.5,-110,-120,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic (ORL),bovada,11.5,200,-275,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,11.5,-145,110,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr. (ORL),bovada,11.5,125,-165,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,12.5,-115,-115,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,12.5,-150,115,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,12.5,120,-160,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,12.5,-110,-120,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr. (ORL),bovada,12.5,165,-220,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,13.5,115,-150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,13.5,-115,-115,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,13.5,155,-210,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,13.5,120,-160,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,14.5,150,-200,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,14.5,115,-150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,14.5,200,-275,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,14.5,155,-210,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,15.5,190,-260,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,15.5,145,-190,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,15.5,200,-275,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs (ORL),bovada,16.5,185,-250,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic (ORL),bovada,6.5,-260,190,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic (ORL),bovada,7.5,-180,135,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr. (ORL),bovada,7.5,-295,215,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,8.5,-290,210,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic (ORL),bovada,8.5,-125,-105,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr. (ORL),bovada,8.5,-200,150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black (ORL),bovada,9.5,-295,215,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr. (ORL),bovada,9.5,-200,150,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic (ORL),bovada,9.5,110,-145,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva (ORL),bovada,9.5,-280,205,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr. (ORL),bovada,9.5,-145,110,2027-01-01T09:26:27.556446Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black,draftkings,12.5,-112,-114,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane,draftkings,18.5,-108,-118,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs,draftkings,13.5,-114,-112,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic,draftkings,8.5,-122,-104,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva,draftkings,12.5,-109,-116,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr.,draftkings,10.5,-104,-123,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson,draftkings,10.5,-126,-101,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins,draftkings,13.5,-110,-116,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson,draftkings,12.5,-127,100,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe,draftkings,15.5,-106,-121,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren,draftkings,11.5,-123,-103,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter,draftkings,8.5,-123,-103,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed,draftkings,9.5,-107,-119,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr.,draftkings,11.5,-107,-119,2027-01-01T09:26:20.462830Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Desmond Bane,fanduel,18.5,-114,-114,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Suggs,fanduel,13.5,-130,-102,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Daniss Jenkins,fanduel,13.5,-120,-110,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Jalen Duren,fanduel,11.5,-120,-110,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Tristan da Silva,fanduel,12.5,-114,-114,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Wendell Carter Jr.,fanduel,10.5,102,-136,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Nikola Vucevic,fanduel,8.5,-128,-104,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Anthony Black,fanduel,12.5,-114,-114,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Isaiah Joe,fanduel,15.5,-104,-128,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Duncan Robinson,fanduel,13.5,100,-132,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Ausar Thompson,fanduel,10.5,-136,102,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Huerter,fanduel,8.5,-130,-102,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Paul Reed,fanduel,9.5,-112,-118,2027-01-01T09:27:31.011935Z
+1054280,2027-01-02T00:30:00Z,Detroit Pistons,Orlando Magic,Kevin Porter Jr.,fanduel,11.5,-108,-122,2027-01-01T09:27:31.011935Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,10.5,-200,150,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,10.5,-185,140,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,11.5,-145,110,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,11.5,-135,105,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,12.5,-290,210,2027-01-01T09:22:27.405364Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,12.5,-275,200,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,12.5,-110,-120,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,12.5,-105,-125,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,13.5,-275,200,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,13.5,-210,155,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,13.5,-275,200,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,13.5,120,-160,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,13.5,125,-165,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,14.5,-200,150,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,14.5,-160,120,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,14.5,-200,150,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,14.5,-275,200,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,14.5,155,-210,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,14.5,165,-220,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,15.5,-150,115,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,15.5,-120,-110,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,15.5,-150,115,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,15.5,-210,155,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,15.5,200,-275,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,15.5,210,-290,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,16.5,-120,-110,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,16.5,105,-135,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,16.5,-120,-110,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,16.5,-160,120,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,17.5,105,-135,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,17.5,135,-180,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,17.5,105,-135,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,17.5,-125,-105,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,18.5,135,-180,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles (TOR),bovada,18.5,170,-230,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,18.5,135,-180,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,18.5,100,-130,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland (LAC),bovada,19.5,165,-220,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,19.5,125,-165,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,19.5,-245,180,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley (TOR),bovada,20.5,155,-210,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,20.5,-190,145,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,21.5,-160,120,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,22.5,-125,-105,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,23.5,100,-130,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,24.5,120,-160,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett (TOR),bovada,25.5,145,-190,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter (TOR),bovada,9.5,-280,205,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl (TOR),bovada,9.5,-260,190,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram (LAC),bovada,19.5,165,-220,2027-01-01T09:26:27.465230Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram,draftkings,16.5,-120,-106,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland,draftkings,16.5,-117,-109,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles,draftkings,15.5,-120,-106,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley,draftkings,17.5,-123,-104,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter,draftkings,12.5,-107,-119,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett,draftkings,22.5,-122,-105,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl,draftkings,11.5,-133,104,2027-01-01T09:26:20.578888Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,RJ Barrett,fanduel,23.5,100,-132,2027-01-01T09:27:31.466831Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Collin Murray-Boyles,fanduel,15.5,-122,-108,2027-01-01T09:27:31.466831Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Immanuel Quickley,fanduel,17.5,-130,-102,2027-01-01T09:27:31.466831Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Ja'Kobe Walter,fanduel,12.5,-112,-118,2027-01-01T09:27:31.466831Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Jakob Poeltl,fanduel,12.5,-102,-130,2027-01-01T09:27:31.466831Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Darius Garland,fanduel,16.5,-108,-122,2027-01-01T09:27:31.466831Z
+1054474,2027-01-02T00:30:00Z,Toronto Raptors,Los Angeles Clippers,Brandon Ingram,fanduel,16.5,-102,-130,2027-01-01T09:27:31.466831Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,10.5,-190,145,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,11.5,-135,105,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,12.5,-105,-125,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,13.5,-245,180,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,13.5,125,-165,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,14.5,-185,140,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,14.5,160,-215,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,15.5,-145,110,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,15.5,205,-280,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,16.5,-110,-120,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,16.5,-290,210,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,17.5,-230,170,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,17.5,115,-150,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,17.5,-220,165,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,18.5,-180,135,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,18.5,-240,175,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,18.5,145,-190,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,18.5,-170,130,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,19.5,-145,110,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,19.5,-185,140,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James (PHI),bovada,19.5,180,-245,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,19.5,-135,105,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,20.5,-115,-115,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,20.5,-150,115,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,20.5,-110,-120,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,20.5,-210,155,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,21.5,110,-145,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,21.5,-120,-110,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,21.5,115,-150,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,21.5,-165,125,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,22.5,135,-180,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,22.5,105,-135,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro (MIL),bovada,22.5,140,-185,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,22.5,-135,105,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown (PHI),bovada,23.5,165,-220,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,23.5,125,-165,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,23.5,-110,-120,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid (PHI),bovada,24.5,155,-210,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,24.5,110,-145,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,25.5,135,-180,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Kentavious Caldwell-Pope (PHI),bovada,3.5,-170,130,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Kentavious Caldwell-Pope (PHI),bovada,4.5,-105,-125,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons (PHI),bovada,5.5,-260,190,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Kentavious Caldwell-Pope (PHI),bovada,5.5,145,-190,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons (PHI),bovada,6.5,-170,130,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Kentavious Caldwell-Pope (PHI),bovada,6.5,205,-280,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons (PHI),bovada,7.5,-120,-110,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons (PHI),bovada,8.5,115,-150,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons (PHI),bovada,9.5,160,-215,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe (PHI),bovada,9.5,-260,190,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey (PHI),bovada,19.5,-275,200,2027-01-01T09:26:27.732968Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro,draftkings,20.5,-108,-118,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown,draftkings,20.5,-112,-114,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey,draftkings,23.5,-109,-117,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe,draftkings,12.5,-105,-121,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons,draftkings,7.5,-120,-106,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid,draftkings,21.5,-116,-110,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James,draftkings,16.5,-107,-119,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Kentavious Caldwell-Pope,draftkings,4.5,-104,-123,2027-01-01T09:26:20.689348Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,LeBron James,fanduel,16.5,100,-132,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Joel Embiid,fanduel,21.5,-114,-114,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyrese Maxey,fanduel,23.5,-106,-125,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,VJ Edgecombe,fanduel,12.5,-112,-118,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Jaylen Brown,fanduel,20.5,-114,-114,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Anfernee Simons,fanduel,7.5,-120,-110,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Kentavious Caldwell-Pope,fanduel,4.5,-102,-130,2027-01-01T09:27:31.167853Z
+1054281,2027-01-02T01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,Tyler Herro,fanduel,20.5,-108,-122,2027-01-01T09:27:31.167853Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun,betrivers,22.5,-127,-107,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson,betrivers,15.5,-120,-113,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet,betrivers,10.5,-122,-110,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith Jr.,betrivers,13.5,-120,-113,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant,betrivers,20.5,-117,-115,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie,betrivers,11.5,-122,-110,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr.,betrivers,12.5,-129,-106,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall,betrivers,15.5,-122,-112,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama,betrivers,14.5,-132,-103,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio de Larrea,betrivers,7.5,-103,-134,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason,betrivers,8.5,-127,-107,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher,betrivers,13.5,-115,-118,2027-01-01T09:26:26.260196Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet (HOU),bovada,10.5,-125,-105,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,10.5,-280,205,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie (DAL),bovada,10.5,-170,130,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr. (DAL),bovada,10.5,-230,170,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason (HOU),bovada,10.5,145,-190,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,10.5,-280,205,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet (HOU),bovada,11.5,105,-135,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,11.5,-200,150,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie (DAL),bovada,11.5,-125,-105,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr. (DAL),bovada,11.5,-165,125,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason (HOU),bovada,11.5,190,-260,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,11.5,-200,150,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,12.5,-275,200,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet (HOU),bovada,12.5,140,-185,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,12.5,-150,115,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie (DAL),bovada,12.5,105,-135,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr. (DAL),bovada,12.5,-125,-105,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,12.5,-290,210,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,12.5,-250,185,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,12.5,-150,115,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,13.5,-210,155,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet (HOU),bovada,13.5,180,-245,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,13.5,-115,-115,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie (DAL),bovada,13.5,135,-180,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr. (DAL),bovada,13.5,105,-135,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,13.5,-215,160,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,13.5,-185,140,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,13.5,-115,-115,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,14.5,-160,120,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,14.5,115,-150,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie (DAL),bovada,14.5,175,-240,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr. (DAL),bovada,14.5,135,-180,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,14.5,-165,125,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,14.5,-145,110,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,14.5,115,-150,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,15.5,-120,-110,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,15.5,145,-190,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr. (DAL),bovada,15.5,170,-230,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,15.5,-125,-105,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,15.5,-110,-120,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,15.5,145,-190,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,16.5,105,-135,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith (HOU),bovada,16.5,185,-250,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,16.5,-275,200,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,16.5,105,-135,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,16.5,115,-150,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher (DAL),bovada,16.5,185,-250,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,17.5,135,-180,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,17.5,-215,160,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,17.5,130,-170,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,17.5,150,-200,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,18.5,-260,190,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson (HOU),bovada,18.5,170,-230,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,18.5,-165,125,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall (DAL),bovada,18.5,165,-220,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama (DAL),bovada,18.5,185,-250,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,19.5,-210,155,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,19.5,-130,100,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,20.5,-160,120,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,20.5,-105,-125,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,21.5,-130,100,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,21.5,120,-160,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,22.5,-105,-125,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant (HOU),bovada,22.5,145,-190,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,23.5,115,-150,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun (HOU),bovada,24.5,145,-190,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason (HOU),bovada,6.5,-280,205,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason (HOU),bovada,7.5,-185,140,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet (HOU),bovada,8.5,-245,180,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason (HOU),bovada,8.5,-130,100,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet (HOU),bovada,9.5,-170,130,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie (DAL),bovada,9.5,-240,175,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason (HOU),bovada,9.5,105,-135,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea (DAL),bovada,5.5,-220,165,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea (DAL),bovada,6.5,-145,110,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea (DAL),bovada,7.5,100,-130,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea (DAL),bovada,8.5,140,-185,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea (DAL),bovada,9.5,190,-260,2027-01-01T09:26:27.812291Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie,draftkings,11.5,-125,-102,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr.,draftkings,12.5,-124,-103,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall,draftkings,15.5,-123,-104,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama,draftkings,15.5,-106,-120,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher,draftkings,13.5,-113,-113,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun,draftkings,22.5,-103,-123,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson,draftkings,15.5,-116,-110,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet,draftkings,10.5,-121,-105,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith Jr.,draftkings,13.5,-112,-114,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant,draftkings,20.5,-105,-121,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason,draftkings,8.5,-124,-103,2027-01-01T09:27:32.073555Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea,draftkings,7.5,100,-127,2027-01-01T09:26:20.766289Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Kevin Durant,fanduel,20.5,-114,-114,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Alperen Sengun,fanduel,22.5,-114,-114,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Amen Thompson,fanduel,15.5,-118,-112,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Jabari Smith,fanduel,13.5,-118,-112,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Fred VanVleet,fanduel,10.5,-114,-114,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Santi Aldama,fanduel,15.5,100,-132,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Morez Johnson Jr.,fanduel,12.5,-118,-112,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Naji Marshall,fanduel,15.5,-125,-106,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Zaccharie Risacher,fanduel,13.5,-120,-110,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Max Christie,fanduel,12.5,102,-136,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Tari Eason,fanduel,8.5,-122,-108,2027-01-01T09:27:30.865055Z
+1054282,2027-01-02T01:30:00Z,Houston Rockets,Dallas Mavericks,Sergio De Larrea,fanduel,7.5,102,-136,2027-01-01T09:27:30.865055Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh (UTA),bovada,10.5,-220,165,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,10.5,-275,200,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr. (UTA),bovada,10.5,-170,130,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta (BOS),bovada,10.5,-180,135,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk (UTA),bovada,10.5,155,-210,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh (UTA),bovada,11.5,-160,120,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,11.5,-190,145,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr. (UTA),bovada,11.5,-125,-105,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta (BOS),bovada,11.5,-130,100,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk (UTA),bovada,11.5,205,-280,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh (UTA),bovada,12.5,-120,-110,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,12.5,-145,110,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr. (UTA),bovada,12.5,105,-135,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta (BOS),bovada,12.5,100,-130,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh (UTA),bovada,13.5,110,-145,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,13.5,-110,-120,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr. (UTA),bovada,13.5,135,-180,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta (BOS),bovada,13.5,130,-170,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh (UTA),bovada,14.5,140,-185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,14.5,120,-160,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,14.5,-250,185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr. (UTA),bovada,14.5,175,-240,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,14.5,-275,200,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta (BOS),bovada,14.5,170,-230,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh (UTA),bovada,15.5,180,-245,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,15.5,150,-200,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,15.5,-190,145,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,15.5,-210,155,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,15.5,-250,185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas (UTA),bovada,16.5,190,-260,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,16.5,-150,115,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,16.5,-160,120,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,16.5,-260,190,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,16.5,-190,145,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,17.5,-115,-115,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,17.5,-125,-105,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,17.5,-200,150,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,17.5,-280,205,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,17.5,-150,115,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,18.5,110,-145,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,18.5,100,-130,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,18.5,-160,120,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,18.5,-215,160,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,18.5,-120,-110,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,19.5,135,-180,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,19.5,125,-165,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,19.5,-125,-105,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,19.5,-170,130,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,19.5,105,-135,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White (BOS),bovada,20.5,170,-230,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George (UTA),bovada,20.5,155,-210,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,20.5,100,-130,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,20.5,-135,105,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,20.5,130,-170,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,21.5,125,-165,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,21.5,-110,-120,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard (BOS),bovada,21.5,160,-215,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen (UTA),bovada,22.5,150,-200,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,22.5,115,-150,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,23.5,-250,185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George (BOS),bovada,23.5,140,-185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,24.5,-200,150,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,25.5,-165,125,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,26.5,-130,100,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,27.5,-110,-120,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,28.5,110,-145,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum (BOS),bovada,29.5,130,-170,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie (UTA),bovada,4.5,-220,165,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie (UTA),bovada,5.5,-145,110,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie (UTA),bovada,6.5,105,-135,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk (UTA),bovada,6.5,-250,185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie (UTA),bovada,7.5,150,-200,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk (UTA),bovada,7.5,-170,130,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie (UTA),bovada,8.5,205,-280,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk (UTA),bovada,8.5,-120,-110,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr. (UTA),bovada,9.5,-240,175,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta (BOS),bovada,9.5,-250,185,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk (UTA),bovada,9.5,115,-150,2027-01-01T09:26:28.208112Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh,draftkings,12.5,-119,-107,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cameron Thomas,draftkings,13.5,-110,-115,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White,draftkings,17.5,-113,-113,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr.,draftkings,11.5,-126,-102,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum,draftkings,27.5,-108,-118,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie,draftkings,6.5,103,-131,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George,draftkings,17.5,-124,-103,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen,draftkings,19.5,-121,-105,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta,draftkings,11.5,-129,101,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George,draftkings,21.5,-110,-116,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard,draftkings,18.5,-116,-110,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk,draftkings,8.5,-118,-108,2027-01-01T09:27:20.093065Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jayson Tatum,fanduel,27.5,-112,-118,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Paul George,fanduel,22.5,-110,-120,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Derrick White,fanduel,17.5,-114,-114,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Neemias Queta,fanduel,12.5,100,-132,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Payton Pritchard,fanduel,18.5,-118,-112,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Lauri Markkanen,fanduel,19.5,-120,-110,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Jaren Jackson Jr.,fanduel,12.5,-108,-122,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Keyonte George,fanduel,17.5,-132,100,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Svi Mykhailiuk,fanduel,8.5,-108,-122,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Josh Okogie,fanduel,6.5,102,-136,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Brice Sensabaugh,fanduel,12.5,-112,-118,2027-01-01T09:27:31.310364Z
+1054283,2027-01-02T02:30:00Z,Utah Jazz,Boston Celtics,Cam Thomas,fanduel,13.5,-125,-106,2027-01-01T09:27:31.310364Z
